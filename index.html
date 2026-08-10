@@ -4,26 +4,23 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>OUTRANK | Mercadeo digital para negocios en Puerto Rico</title>
-<!-- Reescrito 2026-08-07. El porque esta en el commit, no aqui: este archivo se
-     sirve tal cual al publico y las frases retiradas no vuelven a viajar en el. -->
 <meta name="description" content="Auditamos gratis la presencia digital de tu negocio y te decimos qué está fallando, con datos medidos. Páginas web y Google en Puerto Rico.">
 <link rel="canonical" href="https://outrankpr.com/">
 
-<!-- Las fuentes se piden de una vez, antes de que el navegador termine de leer
-     el CSS. Sin esto el titular aparece primero con la fuente del sistema y
-     luego SALTA al cambiar (FOUT). Con swap + preload se ve la tipografia
-     correcta casi siempre, y si la red falla el texto igual se lee. -->
-<link rel="preload" href="fuentes/archivo.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="fuentes/jetbrains-mono.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fuentes/worksans-var.woff2" as="font" type="font/woff2" crossorigin>
 
 <meta property="og:type" content="website">
 <meta property="og:title" content="OUTRANK | Mercadeo digital para negocios en Puerto Rico">
 <meta property="og:description" content="Te decimos gratis qué está fallando en tu presencia digital, con datos medidos. Después lo arreglamos.">
 <meta property="og:image" content="https://outrankpr.com/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta property="og:url" content="https://outrankpr.com/">
+<meta property="og:locale" content="es_PR">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#D2D6D4">
 
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='8' fill='%230E1524'/><path d='M26 68V32h12l12 22 12-22h12v36H62V48L52 66h-4L38 48v20z' fill='%23FF9843'/></svg>">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='12' fill='%23D2D6D4'/><path d='M39.84 9.25 A42 42 0 0 0 39.84 90.75' fill='none' stroke='%234C5351' stroke-width='10' stroke-dasharray='11 9.08'/><path d='M50 8 A42 42 0 0 1 50 92 Z' fill='%2300857A'/><rect x='46.6' y='8' width='6.8' height='84' fill='%2316211F'/></svg>">
 
 <script type="application/ld+json">
 {
@@ -48,273 +45,419 @@
 </script>
 
 <style>
-/* ============================================================================
-   OUTRANK: mundo visual reconstruido 2026-08-08.
-   La pagina se ve como lo que OUTRANK entrega, que es un INFORME MEDIDO:
-   tinta azul de documento, papel hueso, una sola senal calida para lo que
-   pide atencion, y numeracion solo donde el contenido si es una secuencia.
-   El razonamiento completo va en el commit, no aqui.
-   ============================================================================ */
-/* ---------------------------------------------------------------------------
-   Tipografia propia, auto-hospedada. Nada de CDN ni de Google Fonts: se sirve
-   desde el mismo dominio, no hay peticion a terceros y no se puede caer.
-   Las dos son variables (un archivo cubre del peso 100 al 900) y suman 75 KB.
-   Licencia SIL Open Font License 1.1, copia en fuentes/.
-   --------------------------------------------------------------------------- */
+/* ===========================================================================
+   OUTRANK · direccion C "ANTES / DESPUES" (escogida 09-ago-2026).
+   Esta hoja es hermana de generar-posts.js: misma paleta, misma tipografia,
+   mismo logo. Si se cambia un token aqui hay que cambiarlo alla, o la pagina
+   y las 33 tarjetas de Instagram dejan de ser la misma marca.
+   El razonamiento va en el commit, no aqui: este archivo se sirve al publico.
+   =========================================================================== */
+
 @font-face{
-  font-family:'Archivo';
-  src:url('fuentes/archivo.woff2') format('woff2-variations'),
-      url('fuentes/archivo.woff2') format('woff2');
+  font-family:'Work Sans';
+  src:url('fuentes/worksans-var.woff2') format('woff2-variations');
   font-weight:100 900;
-  font-style:normal;
-  font-display:swap;
-}
-@font-face{
-  font-family:'JetBrains Mono';
-  src:url('fuentes/jetbrains-mono.woff2') format('woff2-variations'),
-      url('fuentes/jetbrains-mono.woff2') format('woff2');
-  font-weight:100 800;
   font-style:normal;
   font-display:swap;
 }
 
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 
+/* La paleta COMPLETA vive aqui, en :root sin condicion. Un color cuya unica
+   definicion viva dentro de un @media no aplica en el estado por defecto, que
+   es el que ve la mayoria. La marca es clara y se compromete: color-scheme
+   light evita que el navegador invierta nada por su cuenta. */
 :root{
-  --sans:'Archivo',-apple-system,BlinkMacSystemFont,'Segoe UI',system-ui,sans-serif;
-  --mono:'JetBrains Mono',ui-monospace,'SF Mono','Cascadia Mono',Consolas,monospace;
-  /* tinta */
-  --bg:#0E1524;          /* azul de tinta, no negro */
-  --sup:#162034;
-  --sup2:#1C2941;
-  --lin:rgba(242,239,233,.14);
-  --lin-f:rgba(242,239,233,.30);
-  /* papel */
-  --tx:#F2EFE9;          /* hueso, no blanco puro */
-  --mut:#A3AFC6;
-  /* senal: una sola, calida, para lo que pide atencion */
-  --ac:#FF9843;
-  --ac2:#FFB068;
-  --ac-tx:#0E1524;       /* tinta sobre la senal */
-  --max:1140px;
+  color-scheme:light;
+
+  --bg:#D2D6D4;      /* niebla · la mitad DESPUES */
+  --wash:#C2C7C5;    /* la mitad ANTES, mas oscura que el fondo */
+  --tx:#16211F;      /* tinta */
+  --mut:#4C5351;     /* secundario · 5.37:1 sobre niebla, 4.61:1 sobre wash */
+  --ac:#00857A;      /* SOLO RELLENA. 3.09:1: no aguanta texto, nunca */
+  --ac-tx:#00544C;   /* el UNICO verde que lleva letra. 6.03 / 5.17:1 */
+
+  --lin:rgba(22,33,31,.15);
+  --lin-f:rgba(22,33,31,.30);
+
+  --max:1180px;
+  --barra:6px;       /* el grosor de la linea del cambio */
 }
+
+/* En monitor grande un contenedor clavado flota con margenes enormes. El ancho
+   de LECTURA lo sigue limitando cada bloque por su cuenta con max-width en ch. */
+@media(min-width:1500px){ :root{--max:1340px} }
+@media(min-width:1800px){ :root{--max:1460px} }
 
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 body{
   background:var(--bg);
   color:var(--tx);
-  font:17px/1.68 var(--sans);
+  font:17px/1.66 'Work Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;
   font-synthesis-weight:none;
   overflow-x:hidden;
-  /* trama fina de papel milimetrado: el informe vive sobre una cuadricula */
-  background-image:
-    linear-gradient(rgba(242,239,233,.028) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(242,239,233,.028) 1px, transparent 1px);
-  background-size:64px 64px;
-  background-attachment:fixed;
+  -webkit-font-smoothing:antialiased;
 }
 img{max-width:100%;height:auto;display:block}
 a{color:inherit}
-.env{width:100%;max-width:var(--max);margin:0 auto;padding:0 22px}
-/* En monitores grandes 1140px se ve flotando en el medio con margenes enormes.
-   El ancho de LECTURA lo sigue limitando cada bloque de texto por su cuenta
-   (max-width en ch), asi que ensanchar el contenedor no daña la lectura. */
-@media(min-width:1500px){ :root{--max:1320px} }
-@media(min-width:1800px){ :root{--max:1440px} }
+svg{display:block}
 
-/* ---------- tipografia: peso extremo arriba, lectura tranquila abajo ------- */
-h1,h2,h3{line-height:1.04;font-weight:900;letter-spacing:-.038em;text-wrap:balance}
-h1{font-size:clamp(40px,7.6vw,80px);letter-spacing:-.045em}
-h2{font-size:clamp(30px,4.8vw,48px)}
-h3{font-size:20px;letter-spacing:-.022em;font-weight:800;line-height:1.2}
-.ac{color:var(--ac)}
+.env{width:100%;max-width:var(--max);margin:0 auto;padding:0 24px}
 
-/* la etiqueta de seccion es un dato del informe, no un adorno */
-.eti{
-  font-family:var(--mono);
-  font-size:11px;letter-spacing:.22em;text-transform:uppercase;
-  color:var(--mut);font-weight:600;margin-bottom:18px;
-  display:flex;align-items:center;gap:12px;
+/* Salto al contenido: obligatorio para quien navega con teclado. */
+.saltar{position:absolute;left:-9999px;top:0;z-index:200;
+  background:var(--tx);color:var(--bg);padding:14px 20px;font-weight:600;
+  border-radius:0 0 4px 0;text-decoration:none}
+.saltar:focus{left:0}
+/* main lleva tabindex="-1" para recibir el foco del salto. Sin esto el
+   navegador le dibuja un anillo alrededor de toda la pagina al llegar. */
+main:focus{outline:none}
+
+/* ---------- LA FIRMA: la division antes/despues ---------------------------
+   La mitad izquierda en wash es el ANTES, la derecha en niebla el DESPUES, y
+   la barra de tinta en el medio es el cambio. Es exactamente lo que hace cada
+   tarjeta de Instagram. El texto CRUZA la division a proposito: por eso la
+   franja va detras (z-index 0) y el contenido encima (position:relative). --- */
+.dividido{position:relative;isolation:isolate}
+.dividido::before{
+  content:'';position:absolute;left:0;top:0;bottom:0;width:50%;
+  background:var(--wash);z-index:0;
 }
-.eti::after{content:'';flex:1;height:1px;background:var(--lin);max-width:120px}
+.dividido > *{position:relative;z-index:1}
 
-/* ---------- botones: minimo 48px de alto, se pulsan con el dedo ---------- */
+/* La barra del cambio. Solo baja una parte de la altura, no de tope a tope:
+   asi lee como una marca de corte y no como un borde de tabla. */
+.corte{position:absolute;left:50%;top:0;width:var(--barra);
+  background:var(--tx);transform:translateX(calc(var(--barra) / -2));z-index:0}
+
+/* ---------- tipografia ---------------------------------------------------
+   Una sola familia, como en las tarjetas, pero con dos tratamientos que no se
+   parecen: el display va pesado y con el tracking cerrado; el rotulo va en
+   mayusculas con el tracking muy abierto. El eje variable hace la separacion,
+   no una segunda fuente. --------------------------------------------------- */
+h1,h2,h3{font-weight:600;letter-spacing:-.03em;line-height:1.12;text-wrap:balance}
+h1{font-size:clamp(42px, 6.4vw, 82px);letter-spacing:-.042em;line-height:1.04}
+h2{font-size:clamp(31px, 4.2vw, 52px);letter-spacing:-.035em}
+h3{font-size:20px;letter-spacing:-.02em;line-height:1.25}
+
+/* El rotulo de seccion: mismo tratamiento que "AUDITORIA EN VIVO" en las
+   tarjetas. Verde-texto, nunca el verde de relleno. */
+.rot{
+  font-size:12px;letter-spacing:.22em;text-transform:uppercase;
+  color:var(--ac-tx);font-weight:600;margin-bottom:20px;
+  display:flex;align-items:center;gap:14px;
+}
+.rot::after{content:'';flex:1;height:2px;background:var(--ac);max-width:110px;opacity:.5}
+.rot.centro{justify-content:center}
+.rot.centro::after{display:none}
+
+.verde{color:var(--ac-tx)}
+.apagado{color:var(--mut)}
+
+/* ---------- el logo: la O partida ---------------------------------------- */
+.marca{display:inline-flex;align-items:center;gap:13px;text-decoration:none;
+  min-height:44px}
+.marca .wm{font-size:23px;font-weight:600;letter-spacing:-.035em;color:var(--tx)}
+.marca .wm i{font-style:normal;color:var(--ac-tx)}
+
+/* ---------- botones: 54px de alto, se pulsan con el dedo ----------------- */
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;
-  min-height:54px;padding:15px 30px;border-radius:4px;font-size:17px;font-weight:700;
+  min-height:54px;padding:15px 30px;border-radius:3px;
+  font-size:17px;font-weight:600;letter-spacing:.01em;
   text-decoration:none;border:0;cursor:pointer;text-align:center;
+  font-family:inherit;
   transition:transform .2s cubic-bezier(.32,.72,0,1),background-color .2s,border-color .2s,color .2s}
 .btn:hover{transform:translateY(-2px)}
 .btn:active{transform:translateY(0) scale(.99)}
-.btn:focus-visible,.nav-l a:focus-visible,.pie a:focus-visible,.logo:focus-visible{
-  outline:3px solid var(--ac);outline-offset:3px;border-radius:3px}
-.btn-p{background:var(--ac);color:var(--ac-tx)}
-.btn-p:hover{background:var(--ac2)}
-.btn-s{background:transparent;color:var(--tx);border:1.5px solid var(--lin-f)}
-.btn-s:hover{border-color:var(--tx)}
+/* Foco visible con tinta: 11.25:1, se ve sobre las dos mitades. */
+.btn:focus-visible,a:focus-visible,input:focus-visible,button:focus-visible{
+  outline:3px solid var(--tx);outline-offset:3px;border-radius:3px}
 
-/* ---------- barra ---------- */
-header{position:sticky;top:0;z-index:50;background:rgba(14,21,36,.86);
-  backdrop-filter:blur(14px);border-bottom:1px solid var(--lin)}
-.nav{display:flex;align-items:center;justify-content:space-between;height:74px}
-.logo{font-size:23px;font-weight:900;letter-spacing:-.05em;text-decoration:none}
-.logo i{font-style:normal;color:var(--ac)}
-.nav-l{display:flex;gap:32px;align-items:center}
-.nav-l a{font-size:15px;color:var(--mut);text-decoration:none;font-weight:500;padding:10px 0;
-  border-bottom:1px solid transparent;transition:color .2s,border-color .2s}
+/* Primario: tinta solida con la niebla encima. 11.25:1. Es el mismo boton
+   OUTRANKPR.COM que cierra cada tarjeta. */
+.btn-p{background:var(--tx);color:var(--bg)}
+.btn-p:hover{background:var(--ac-tx);color:#fff}
+/* Secundario: sin relleno, borde de tinta. */
+.btn-s{background:transparent;color:var(--tx);box-shadow:inset 0 0 0 1.5px var(--lin-f)}
+.btn-s:hover{box-shadow:inset 0 0 0 1.5px var(--tx)}
+
+/* ---------- barra de arriba --------------------------------------------- */
+header{position:sticky;top:0;z-index:50;
+  background:color-mix(in srgb, var(--bg) 88%, transparent);
+  backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--lin)}
+/* color-mix no existe en navegadores viejos y ahi el header saldria sin fondo,
+   con el texto de la pagina pasandole por debajo al hacer scroll. */
+@supports not (background:color-mix(in srgb,#000 50%,transparent)){
+  header{background:var(--bg)}
+}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:20px;height:76px}
+.nav-l{display:flex;gap:34px;align-items:center}
+.nav-l a{font-size:15px;color:var(--mut);text-decoration:none;font-weight:500;
+  padding:11px 0;border-bottom:2px solid transparent;
+  transition:color .2s,border-color .2s}
 .nav-l a:hover{color:var(--tx);border-bottom-color:var(--ac)}
-@media(max-width:860px){.nav-l{display:none}}
+@media(max-width:900px){.nav-l{display:none}}
 
-/* ---------- portada ---------- */
-.hero{padding:92px 0 78px;position:relative}
-/* sin orbe de gradiente: en su lugar, la regla de margen de un documento */
-.hero::before{
-  content:'';position:absolute;left:0;top:64px;bottom:64px;width:2px;
-  background:linear-gradient(180deg,var(--ac),transparent);
-  opacity:.55;
+/* ---------- portada ------------------------------------------------------
+   El hero va en dos columnas iguales y el contenedor esta centrado, asi que
+   el 50% del viewport (donde cae la franja y la barra) coincide exactamente
+   con la separacion de las columnas. Eso importa: la primera version tenia el
+   titular a todo el ancho y la barra le caia encima del punto de "Gratis.",
+   como si lo tachara, y toda la mitad derecha quedaba vacia. Un hero cuya
+   mitad "DESPUES" esta en blanco contradice lo que dice la marca. --------- */
+.hero{padding:96px 0 84px;overflow:hidden}
+.hero .corte{height:min(300px, 40%)}
+.hero-g{display:grid;grid-template-columns:1fr;gap:44px;align-items:center}
+@media(min-width:900px){
+  .hero-g{grid-template-columns:1fr 1fr;gap:0}
+  .hero-izq{padding-right:56px}
+  .hero-der{padding-left:56px}
 }
-@media(min-width:900px){ .hero .env{padding-left:46px} .hero::before{left:22px} }
-.hero p.sub{font-size:clamp(17px,2.3vw,21px);color:var(--mut);max-width:58ch;margin:28px 0 38px}
+.hero h1{max-width:12ch}
+.hero .sub{font-size:clamp(17px,1.7vw,20px);color:var(--mut);max-width:46ch;margin:28px 0 36px}
 .hero-b{display:flex;gap:14px;flex-wrap:wrap}
-.hero .nota{margin-top:22px;font-size:14px;color:var(--mut)}
-
-/* la tira de numeros es la lectura del instrumento */
-.tira{display:flex;gap:0;flex-wrap:wrap;margin-top:60px;border-top:1px solid var(--lin-f)}
-.tira div{padding:26px 34px 0 0;margin-right:34px;border-right:1px solid var(--lin)}
-.tira div:last-child{border-right:0}
-.tira div b{display:block;font-size:44px;font-weight:900;color:var(--tx);
-  letter-spacing:-.05em;line-height:1;font-variant-numeric:tabular-nums}
-.tira div:first-child b{color:var(--ac)}
-.tira div span{display:block;margin-top:8px;font-size:13px;color:var(--mut);
-  font-family:var(--mono);letter-spacing:.04em}
-
-/* ---------- secciones ---------- */
-section{padding:96px 0}
-.sec-t{max-width:730px;margin-bottom:52px}
-.sec-t p{color:var(--mut);margin-top:18px;font-size:18px;max-width:62ch}
-
-/* ---------- pasos: es una SECUENCIA de verdad, por eso van numerados ------- */
-.pasos{display:grid;grid-template-columns:1fr;gap:0;
-  border-top:1px solid var(--lin-f);border-bottom:1px solid var(--lin-f)}
-/* La numeracion va en su propia columna y el texto en la otra. Sin colocacion
-   explicita, el <p> se cae a la columna del numero y el h3 se estira solo. */
-.paso{padding:32px 0;border-bottom:1px solid var(--lin);position:relative;
-  display:grid;grid-template-columns:auto minmax(0,1fr);
-  column-gap:22px;row-gap:9px;align-items:start}
-.paso .n{grid-column:1;grid-row:1}
-.paso h3{grid-column:2;grid-row:1}
-.paso p{grid-column:2;grid-row:2}
-.paso:last-child{border-bottom:0}
-.paso .n{
-  width:auto;height:auto;border-radius:0;background:none;
-  color:var(--ac);font-family:var(--mono);
-  font-weight:700;font-size:13px;letter-spacing:.14em;
-  padding-top:5px;min-width:34px;
+/* En celular cada boton toma su ancho natural y quedan de largos distintos,
+   uno debajo del otro, como si estuvieran mal alineados. Al ancho completo
+   forman una columna limpia y el area de toque es mayor. */
+@media(max-width:520px){ .hero-b{display:grid;grid-template-columns:1fr} }
+.hero .nota{margin-top:22px;font-size:14.5px;color:var(--mut)}
+@media(max-width:899px){
+  /* En una columna la division no tiene donde caer con sentido: al 50% parte
+     el titular por la mitad de una palabra, y como banda al pie cortaba la
+     tira de datos en dos con una franja que no significaba nada (ademas de
+     dejar el texto secundario a 4.61:1 en vez de 5.37:1). Aqui la marca la
+     llevan el logo, la barra de tinta de la muestra y la seccion
+     ANTES / DESPUES, que apilada si funciona. */
+  .hero.dividido::before{display:none}
+  .hero .corte{display:none}
 }
+
+/* La muestra del informe: le da contenido a la mitad viva y ensena de una lo
+   que se entrega. Va rotulada como EJEMPLO y con los datos declarados
+   simulados: nunca se ensena el negocio de nadie sin permiso, y un numero
+   inventado que parezca real es justo lo que este negocio dice que no hace. */
+.muestra{background:var(--bg);border:1px solid var(--lin-f);
+  border-top:var(--barra) solid var(--tx);padding:28px 28px 24px}
+.muestra-t{font-size:11px;letter-spacing:.2em;text-transform:uppercase;
+  color:var(--mut);font-weight:600;margin-bottom:20px;
+  display:flex;align-items:center;justify-content:space-between;gap:12px}
+.muestra-t b{color:var(--tx);font-weight:600}
+.muestra-n{display:flex;align-items:baseline;gap:10px;margin-bottom:24px}
+.muestra-n b{font-size:52px;font-weight:600;letter-spacing:-.05em;line-height:1;
+  color:var(--tx);font-variant-numeric:tabular-nums}
+.muestra-n span{font-size:15px;color:var(--mut)}
+.muestra ul{list-style:none;display:flex;flex-direction:column;gap:13px;
+  border-top:1px solid var(--lin);padding-top:20px}
+.muestra li{font-size:15px;padding-left:30px;position:relative;color:var(--tx)}
+/* La diferencia entre hallazgo y acierto NO puede depender solo del color:
+   la vineta del fallo es punteada y la del acierto solida, igual que el arco
+   muerto y el arco vivo del logo. Se distingue en blanco y negro. */
+.muestra li::before{content:'';position:absolute;left:0;top:10px;width:18px;height:2px}
+.muestra li.mal{color:var(--mut)}
+.muestra li.mal::before{
+  background:repeating-linear-gradient(90deg,var(--mut) 0 4px,transparent 4px 7px)}
+.muestra li.bien::before{background:var(--ac)}
+.muestra-pie{margin-top:22px;padding-top:16px;border-top:1px solid var(--lin);
+  font-size:12.5px;color:var(--mut);line-height:1.5}
+
+/* la tira de datos: la lectura del instrumento */
+.tira{display:flex;flex-wrap:wrap;gap:0;margin-top:62px;
+  border-top:2px solid var(--tx)}
+.tira div{padding:26px 40px 0 0;margin-right:40px;
+  border-right:1px solid var(--lin);flex:0 1 auto}
+.tira div:last-child{border-right:0;margin-right:0}
+.tira b{display:block;font-size:clamp(38px,4.4vw,48px);font-weight:600;
+  letter-spacing:-.045em;line-height:1;font-variant-numeric:tabular-nums;
+  color:var(--tx)}
+.tira div:first-child b{color:var(--ac-tx)}
+.tira span{display:block;margin-top:9px;font-size:13px;color:var(--mut);
+  letter-spacing:.04em;max-width:20ch}
+/* En pantalla angosta los tres no caben en fila: con flex-wrap el primero se
+   quedaba solo arriba con su borde vertical colgando y los otros dos bajaban.
+   Apilados con separador horizontal se leen de corrido y no queda ningun
+   borde suelto. */
+@media(max-width:620px){
+  .tira{display:block}
+  .tira div{padding:20px 0;margin-right:0;border-right:0;
+    border-bottom:1px solid var(--lin)}
+  .tira div:last-child{border-bottom:0}
+  .tira span{margin-top:5px;max-width:none}
+}
+
+/* ---------- secciones ---------------------------------------------------- */
+/* scroll-margin-top es red de seguridad, no arreglo: medido, el rotulo cae a
+   y=120 con el header en 77px, asi que hoy no queda tapado. Pero eso depende
+   del padding de abajo, y si alguien lo baja el header se sienta encima del
+   destino de cada ancla del menu. Con esto no puede pasar. */
+section{padding:100px 0;scroll-margin-top:96px}
+.sec-t{max-width:740px;margin-bottom:56px}
+/* :not(.rot) NO es cosmetico. `.sec-t p` es (0,1,1) y `.rot` es (0,1,0), asi
+   que sin la exclusion el parrafo le gana al rotulo por especificidad y los
+   rotulos de seccion salian a 18px gris en vez de 12px verde. Medido: 5 de 7
+   estaban rotos. Es la misma clase de fallo que tenia `.logo` contra `.pie a`
+   en el sitio anterior. Lo mismo aplica a `.cta > p` mas abajo. */
+.sec-t > p:not(.rot){color:var(--mut);margin-top:20px;font-size:18px;max-width:60ch}
+
+/* ---------- el antes / despues: la marca hecha contenido -----------------
+   Esta seccion existe porque es literalmente lo que OUTRANK vende, y porque
+   es la unica forma honesta de usar la firma de la marca: no como adorno,
+   sino diciendo lo que dice. ---------------------------------------------- */
+.ad{display:grid;grid-template-columns:1fr;gap:0;
+  border:1px solid var(--lin-f)}
+@media(min-width:800px){ .ad{grid-template-columns:1fr 1fr} }
+.ad-col{padding:clamp(28px,3.4vw,44px)}
+.ad-antes{background:var(--wash)}
+.ad-desp{background:var(--bg);border-top:var(--barra) solid var(--tx)}
+@media(min-width:800px){
+  .ad-desp{border-top:0;border-left:var(--barra) solid var(--tx)}
+}
+.ad-col h3{margin-bottom:6px}
+.ad-t{font-size:12px;letter-spacing:.22em;text-transform:uppercase;
+  font-weight:600;margin-bottom:16px}
+.ad-antes .ad-t{color:var(--mut)}
+.ad-desp .ad-t{color:var(--ac-tx)}
+.ad-col ul{list-style:none;margin-top:24px;display:flex;flex-direction:column;gap:16px}
+.ad-col li{font-size:16px;padding-left:30px;position:relative;max-width:40ch}
+/* El "antes" va apagado y su vineta es punteada, igual que el arco muerto del
+   logo. El "despues" va en tinta con la vineta solida. La diferencia se lee
+   sin depender del color. */
+.ad-antes li{color:var(--mut)}
+.ad-antes li::before{content:'';position:absolute;left:0;top:11px;width:18px;
+  height:2px;background:repeating-linear-gradient(90deg,var(--mut) 0 4px,transparent 4px 7px)}
+.ad-desp li{color:var(--tx)}
+.ad-desp li::before{content:'';position:absolute;left:0;top:11px;width:18px;
+  height:2px;background:var(--ac)}
+
+/* ---------- pasos: es una secuencia de verdad, por eso van numerados ----- */
+.pasos{display:grid;grid-template-columns:1fr;
+  border-top:2px solid var(--tx)}
+.paso{padding:34px 0;border-bottom:1px solid var(--lin);
+  display:grid;grid-template-columns:auto minmax(0,1fr);
+  column-gap:24px;row-gap:10px;align-items:start}
+.paso .n{grid-column:1;grid-row:1;color:var(--ac-tx);font-weight:600;
+  font-size:13px;letter-spacing:.14em;padding-top:6px;min-width:36px;
+  font-variant-numeric:tabular-nums}
 .paso .n::before{content:'0'}
-.paso h3{margin-bottom:9px}
-.paso p{color:var(--mut);font-size:16px;max-width:64ch}
+.paso h3{grid-column:2;grid-row:1}
+.paso p{grid-column:2;grid-row:2;color:var(--mut);font-size:16px;max-width:62ch}
 @media(min-width:900px){
   .pasos{grid-template-columns:1fr 1fr}
-  .paso{padding:34px 34px 34px 0;border-right:1px solid var(--lin)}
-  .paso:nth-child(2n){padding-left:34px;padding-right:0;border-right:0}
-  /* el tercero se estira a lo ancho: rompe la fila de tres iguales */
+  .paso{padding:36px 36px 36px 0;border-right:1px solid var(--lin)}
+  .paso:nth-child(2n){padding-left:36px;padding-right:0;border-right:0}
+  /* el tercero cruza a lo ancho: rompe la fila de tres iguales */
   .paso:nth-child(3){grid-column:1 / -1;border-right:0;padding-right:0;border-bottom:0}
 }
 
-/* ---------- servicios: zigzag asimetrico, no tres columnas iguales -------- */
-.serv{display:grid;grid-template-columns:1fr;gap:1px;background:var(--lin);
-  border:1px solid var(--lin)}
-@media(min-width:820px){ .serv{grid-template-columns:repeat(5,1fr)} }
-.card{background:var(--bg);padding:34px 30px;transition:background-color .25s ease}
-.card:hover{background:var(--sup)}
-@media(min-width:820px){
+/* ---------- servicios: rejilla asimetrica, no tres columnas iguales ------ */
+.serv{display:grid;grid-template-columns:1fr;gap:1px;
+  background:var(--lin-f);border:1px solid var(--lin-f)}
+@media(min-width:840px){ .serv{grid-template-columns:repeat(5,1fr)} }
+.card{background:var(--bg);padding:36px 32px;transition:background-color .25s ease}
+.card:hover{background:var(--wash)}
+@media(min-width:840px){
   .card:nth-child(1){grid-column:span 3}
   .card:nth-child(2){grid-column:span 2}
   .card:nth-child(3){grid-column:span 5}
-  /* La lista de Automatizacion es la unica a dos columnas. Con `columns` no
-     funcionaba: el <ul> es contenedor de rejilla y las multicolumnas no aplican. */
-  .card:nth-child(3) ul{grid-template-columns:1fr 1fr;column-gap:34px}
+  .card:nth-child(3) ul{grid-template-columns:1fr 1fr;column-gap:36px}
 }
-.card h3{margin-bottom:12px}
-.card p{color:var(--mut);font-size:16px;margin-bottom:20px;max-width:56ch}
-.card ul{list-style:none;display:grid;grid-template-columns:1fr;gap:10px}
-.card li{font-size:15px;color:var(--mut);padding-left:26px;position:relative;
+.card h3{margin-bottom:13px}
+.card > p{color:var(--mut);font-size:16px;margin-bottom:22px;max-width:54ch}
+.card ul{list-style:none;display:grid;grid-template-columns:1fr;gap:11px}
+.card li{font-size:15px;color:var(--mut);padding-left:27px;position:relative;
   break-inside:avoid}
-.card li::before{content:'';position:absolute;left:0;top:9px;width:13px;height:1px;background:var(--ac)}
+.card li::before{content:'';position:absolute;left:0;top:10px;width:14px;height:2px;
+  background:var(--ac)}
 
-/* ---------- industrias: renglones de un indice, no burbujas --------------- */
+/* ---------- industrias: renglones de un indice, no burbujas -------------- */
 .ind{display:flex;flex-wrap:wrap;gap:0}
-.ind span{
-  background:none;border:0;border-radius:0;
-  padding:9px 0;margin-right:26px;font-size:15px;color:var(--mut);
-  border-bottom:1px solid var(--lin);
-}
+.ind span{padding:10px 0;margin-right:28px;font-size:15px;color:var(--mut);
+  border-bottom:1px solid var(--lin)}
 
-/* ---------- por que ---------- */
-.porq{background:var(--sup);border:1px solid var(--lin);border-radius:6px;
-  padding:clamp(30px,5vw,60px);position:relative;overflow:hidden}
-.porq::before{content:'';position:absolute;inset:0 auto 0 0;width:3px;background:var(--ac)}
-.porq-g{display:grid;grid-template-columns:1fr;gap:32px;margin-top:40px}
-@media(min-width:760px){ .porq-g{grid-template-columns:1fr 1fr} }
-.porq-g h3{margin-bottom:11px;font-size:19px}
-.porq-g p{color:var(--mut);font-size:16px;max-width:52ch}
+/* ---------- por que ------------------------------------------------------ */
+.porq{background:var(--wash);padding:clamp(32px,5vw,64px);
+  border-left:var(--barra) solid var(--tx);position:relative}
+.porq-g{display:grid;grid-template-columns:1fr;gap:34px;margin-top:42px}
+@media(min-width:780px){ .porq-g{grid-template-columns:1fr 1fr} }
+.porq-g h3{margin-bottom:12px;font-size:19px}
+/* Sobre wash el secundario cae a 4.61:1. Pasa AA, pero va apretado, asi que
+   aqui el cuerpo sube a tinta y solo lo verdaderamente secundario queda mut. */
+.porq-g p{color:var(--tx);font-size:16px;max-width:50ch;opacity:.86}
 
-/* ---------- precios: el del medio pesa mas, no mide mas ------------------- */
-.pre{display:grid;grid-template-columns:1fr;gap:1px;background:var(--lin);
-  border:1px solid var(--lin)}
-@media(min-width:820px){ .pre{grid-template-columns:1fr 1.18fr 1fr;align-items:stretch} }
-.p{background:var(--bg);padding:36px 30px;display:flex;flex-direction:column;
-  border-radius:0;border:0}
-.p.dest{background:var(--sup2);position:relative}
-.p .tag{position:static;display:inline-flex;align-self:flex-start;
-  background:var(--ac);color:var(--ac-tx);border-radius:3px;
-  font-family:var(--mono);
-  font-size:10px;font-weight:700;letter-spacing:.16em;padding:5px 10px;margin-bottom:16px}
-/* Es un h3 por jerarquia, pero se lee como etiqueta de informe: hay que
-   apagarle el peso 900 y el interlineado apretado que traen los h3. */
-.p .t{font-family:var(--mono);
-  font-size:12px;font-weight:600;line-height:1.4;letter-spacing:.14em;
-  text-transform:uppercase;color:var(--mut);margin-bottom:12px}
-.p .v{font-size:42px;font-weight:900;letter-spacing:-.05em;margin-bottom:6px;
-  font-variant-numeric:tabular-nums;line-height:1}
-.p.dest .v{color:var(--ac)}
+/* ---------- precios: el del medio pesa mas, no mide mas ------------------ */
+.pre{display:grid;grid-template-columns:1fr;gap:1px;
+  background:var(--lin-f);border:1px solid var(--lin-f)}
+@media(min-width:840px){ .pre{grid-template-columns:1fr 1.14fr 1fr;align-items:stretch} }
+.p{background:var(--bg);padding:38px 32px;display:flex;flex-direction:column}
+.p.dest{background:var(--wash)}
+/* line-height:1 a proposito: hace la altura del distintivo predecible
+   (tamano de letra + relleno vertical), que es lo que reserva el espaciador
+   de abajo. Sin esto la altura depende del interlineado heredado. */
+.p .tag{display:inline-flex;align-self:flex-start;
+  background:var(--tx);color:var(--bg);border-radius:3px;
+  font-size:10.5px;line-height:1;font-weight:600;letter-spacing:.16em;
+  padding:8px 11px;margin-bottom:18px}
+/* El distintivo empujaba SOLO la columna del medio 47px hacia abajo, asi que
+   los tres precios quedaban a alturas distintas y la fila se veia rota.
+   Medido en el DOM: rotulo a 38 / 85 / 38. Las otras dos reservan la misma
+   altura y las tres arrancan parejas. */
+.p:not(.dest)::before{content:'';display:block;
+  height:calc(10.5px + 16px);margin-bottom:18px}
+/* Es un h3 por jerarquia, pero se lee como rotulo: hay que apagarle el peso y
+   el interlineado apretado que traen los h3. */
+.p .t{font-size:12px;font-weight:600;line-height:1.4;letter-spacing:.18em;
+  text-transform:uppercase;color:var(--mut);margin-bottom:14px}
+.p .v{font-size:clamp(36px,3.6vw,44px);font-weight:600;letter-spacing:-.045em;
+  margin-bottom:7px;font-variant-numeric:tabular-nums;line-height:1;color:var(--tx)}
+.p.dest .v{color:var(--ac-tx)}
 .p .v small{font-size:15px;font-weight:500;color:var(--mut);letter-spacing:0}
-.p .d{font-size:15px;color:var(--mut);margin-bottom:24px}
-.p ul{list-style:none;display:flex;flex-direction:column;gap:11px;margin-bottom:28px;flex:1}
-.p li{font-size:15px;color:var(--mut);padding-left:26px;position:relative}
-.p li::before{content:'';position:absolute;left:0;top:9px;width:13px;height:1px;background:var(--ac)}
+/* min-height de dos renglones: la mensualidad lleva descripcion de dos lineas
+   y las otras de una, asi que sin esto las tres listas de beneficios
+   arrancaban a alturas distintas (medido: 171 / 218 / 196). */
+.p .d{font-size:15px;color:var(--mut);margin-bottom:26px;min-height:3.32em}
+.p ul{list-style:none;display:flex;flex-direction:column;gap:12px;margin-bottom:30px;flex:1}
+.p li{font-size:15px;color:var(--mut);padding-left:27px;position:relative}
+.p.dest li{color:var(--tx);opacity:.88}
+.p li::before{content:'';position:absolute;left:0;top:10px;width:14px;height:2px;
+  background:var(--ac)}
+/* Los botones se pegan al fondo de su columna: con listas de largo distinto
+   quedarian a alturas distintas y la fila se ve rota. */
+.p .btn{margin-top:auto}
 
-/* ---------- contacto ---------- */
-.cta{background:var(--sup);border:1px solid var(--lin);
-  border-radius:6px;padding:clamp(32px,5vw,64px);text-align:center;position:relative;overflow:hidden}
-.cta::before{content:'';position:absolute;inset:0 0 auto 0;height:3px;background:var(--ac)}
-.cta p{color:var(--mut);max-width:52ch;margin:18px auto 34px;font-size:18px}
-.form{display:flex;flex-direction:column;gap:13px;max-width:430px;margin:0 auto;text-align:left}
-.form label{font-family:var(--mono);
-  font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:var(--mut);font-weight:600}
-.form input{width:100%;min-height:54px;padding:15px 17px;border-radius:4px;background:var(--bg);
-  border:1.5px solid var(--lin-f);color:var(--tx);font-size:16px;font-family:inherit;
-  transition:border-color .2s}
-.form input::placeholder{color:#7683A0}
-.form input:focus{outline:0;border-color:var(--ac);box-shadow:0 0 0 3px rgba(255,152,67,.18)}
-.form .btn{width:100%;margin-top:10px}
-.o{display:flex;align-items:center;gap:16px;margin:28px auto;max-width:430px;color:var(--mut);
-  font-family:var(--mono);font-size:12px;letter-spacing:.1em}
-.o::before,.o::after{content:'';flex:1;height:1px;background:var(--lin)}
+/* ---------- contacto ----------------------------------------------------- */
+.cta{background:var(--wash);padding:clamp(34px,5vw,68px);text-align:center;
+  border-top:var(--barra) solid var(--tx)}
+.cta > p:not(.rot){color:var(--tx);opacity:.86;max-width:50ch;margin:20px auto 36px;font-size:18px}
+.form{display:flex;flex-direction:column;gap:14px;max-width:440px;margin:0 auto;text-align:left}
+.form label{font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--mut);font-weight:600}
+.form input{width:100%;min-height:54px;padding:15px 17px;border-radius:3px;
+  background:var(--bg);border:1.5px solid var(--lin-f);color:var(--tx);
+  font-size:16px;font-family:inherit;transition:border-color .2s,box-shadow .2s}
+/* Sin opacity: con .72 el color efectivo era #727876 y daba 3.07:1 sobre la
+   niebla, bajo AA. El placeholder aqui lleva informacion (el formato del
+   telefono), asi que tiene que leerse. Solido queda en 5.37:1, y se distingue
+   del texto escrito porque ese va en tinta a 11.25:1. */
+.form input::placeholder{color:var(--mut);opacity:1}
+.form input:focus{outline:0;border-color:var(--ac-tx);
+  box-shadow:0 0 0 3px rgba(0,84,76,.20)}
+.form .btn{width:100%;margin-top:12px}
+.o{display:flex;align-items:center;gap:16px;margin:30px auto;max-width:440px;
+  color:var(--mut);font-size:12px;letter-spacing:.12em;text-transform:uppercase}
+.o::before,.o::after{content:'';flex:1;height:1px;background:var(--lin-f)}
 
-/* ---------- pie ---------- */
-footer{border-top:1px solid var(--lin-f);padding:50px 0 36px;margin-top:24px}
-.pie{display:flex;justify-content:space-between;gap:28px;flex-wrap:wrap;align-items:flex-start}
+/* ---------- pie ---------------------------------------------------------- */
+footer{border-top:2px solid var(--tx);padding:54px 0 38px;margin-top:28px}
+.pie{display:flex;justify-content:space-between;gap:34px;flex-wrap:wrap;align-items:flex-start}
 .pie p{color:var(--mut);font-size:15px}
-/* min-height 44px: todo lo que se pulsa tiene que caber en un dedo */
 .pie a{color:var(--mut);font-size:15px;text-decoration:none;
   display:inline-flex;align-items:center;min-height:44px;
   border-bottom:1px solid transparent;transition:color .2s,border-color .2s}
 .pie a:hover{color:var(--tx);border-bottom-color:var(--ac)}
 .pie-c{display:flex;flex-direction:column;gap:2px}
-.logo{display:inline-flex;align-items:center;min-height:44px}
-.pie-b{margin-top:36px;padding-top:26px;border-top:1px solid var(--lin);color:var(--mut);
-  font-family:var(--mono);font-size:12px;letter-spacing:.06em}
+.pie-c .tit{color:var(--tx);font-weight:600}
+.pie-b{margin-top:38px;padding-top:28px;border-top:1px solid var(--lin);
+  color:var(--mut);font-size:12.5px;letter-spacing:.06em}
 
 /* ---------- movimiento: solo si la persona lo permite -------------------- */
 @media (prefers-reduced-motion:reduce){
@@ -325,35 +468,65 @@ footer{border-top:1px solid var(--lin-f);padding:50px 0 36px;margin-top:24px}
 </head>
 <body>
 
+<a href="#top" class="saltar">Saltar al contenido</a>
+
 <header>
   <div class="env nav">
-    <a href="#top" class="logo">OUT<i>RANK</i></a>
-    <nav class="nav-l">
+    <a href="#top" class="marca" aria-label="OUTRANK, inicio">
+      <svg width="34" height="34" viewBox="0 0 100 100" aria-hidden="true" focusable="false">
+        <path d="M39.84 9.25 A42 42 0 0 0 39.84 90.75" fill="none" stroke="#4C5351"
+              stroke-width="10" stroke-dasharray="11 9.08" stroke-linecap="butt"/>
+        <path d="M50 8 A42 42 0 0 1 50 92 Z" fill="#00857A"/>
+        <rect x="46.6" y="8" width="6.8" height="84" fill="#16211F"/>
+      </svg>
+      <span class="wm">OUTRANK<i>PR</i></span>
+    </a>
+    <nav class="nav-l" aria-label="Principal">
       <a href="#como">Cómo funciona</a>
       <a href="#servicios">Servicios</a>
       <a href="#precios">Precios</a>
       <a href="#contacto">Contacto</a>
     </nav>
-    <a href="#contacto" class="btn btn-p" style="min-height:46px;padding:11px 22px;font-size:15px">Auditoria gratis</a>
+    <a href="#contacto" class="btn btn-p" style="min-height:46px;padding:11px 22px;font-size:15px">Auditoría gratis</a>
   </div>
 </header>
 
-<main id="top">
+<!-- tabindex="-1" hace que el salto de arriba de verdad mueva el foco aqui.
+     Sin el, en varios navegadores el foco se queda en el enlace y el siguiente
+     Tab devuelve a la navegacion, que es justo lo que el enlace evita. -->
+<main id="top" tabindex="-1">
 
-<section class="hero">
+<section class="hero dividido">
+  <div class="corte" aria-hidden="true"></div>
   <div class="env">
-    <div class="eti">Mercadeo digital &middot; Puerto Rico</div>
-    <!-- Titular y subtitulo reescritos 2026-08-07. Solo se afirma lo que se mide. -->
-    <h1>Inspección de tu<br>negocio.<br><span class="ac">Gratis.</span></h1>
-    <p class="sub">Analizamos la presencia digital de tu negocio y te entregamos un informe con
-      exactamente qué está fallando. Sin compromiso y sin reunión.</p>
-    <div class="hero-b">
-      <a href="#contacto" class="btn btn-p">Pide tu auditoría gratis</a>
-      <a href="#como" class="btn btn-s">Ver cómo funciona</a>
+    <div class="hero-g">
+      <div class="hero-izq">
+        <p class="rot">Mercadeo digital · Puerto Rico</p>
+        <h1>Inspección de tu negocio. <span class="verde">Gratis.</span></h1>
+        <p class="sub">Analizamos la presencia digital de tu negocio y te entregamos un informe con
+          exactamente qué está fallando. Sin compromiso y sin reunión.</p>
+        <div class="hero-b">
+          <a href="#contacto" class="btn btn-p">Pide tu auditoría gratis</a>
+          <a href="#como" class="btn btn-s">Ver cómo funciona</a>
+        </div>
+        <p class="nota">No hay que pagar nada ni dar tarjeta.</p>
+      </div>
+
+      <div class="hero-der">
+        <aside class="muestra" aria-label="Ejemplo de cómo se ve un informe">
+          <p class="muestra-t"><span>Así se ve el informe</span> <b>EJEMPLO</b></p>
+          <div class="muestra-n"><b>67</b><span>de 100</span></div>
+          <ul>
+            <li class="mal">No hay botón de WhatsApp en la página</li>
+            <li class="mal">Tarda 9.4 segundos en abrir en celular</li>
+            <li class="mal">La ficha de Google no tiene el horario</li>
+            <li class="bien">El teléfono sí se puede pulsar</li>
+          </ul>
+          <p class="muestra-pie">Los datos de arriba son simulados, para enseñar el formato.
+            El tuyo sale con las medidas de tu negocio y sus capturas.</p>
+        </aside>
+      </div>
     </div>
-    <!-- 2026-08-07: fuera las promesas de plazo. El conteo de puntos lo manda
-         auditar.js: son 21. -->
-    <p class="nota">No hay que pagar nada ni dar tarjeta.</p>
 
     <div class="tira">
       <div><b>21</b><span>puntos que revisamos</span></div>
@@ -366,8 +539,8 @@ footer{border-top:1px solid var(--lin-f);padding:50px 0 36px;margin-top:24px}
 <section id="como">
   <div class="env">
     <div class="sec-t">
-      <div class="eti">Como funciona</div>
-      <h2>Primero el diagnóstico.<br>Después hablamos.</h2>
+      <p class="rot">Cómo funciona</p>
+      <h2>Primero el diagnóstico. Después hablamos.</h2>
       <p>La mayoría de las agencias te venden una reunión. Nosotros te damos el diagnóstico
         completo primero, gratis, y tú decides si quieres que lo arreglemos.</p>
     </div>
@@ -395,10 +568,45 @@ footer{border-top:1px solid var(--lin-f);padding:50px 0 36px;margin-top:24px}
   </div>
 </section>
 
+<section>
+  <div class="env">
+    <div class="sec-t">
+      <p class="rot">Lo que cambia</p>
+      <h2>Lo que solemos encontrar</h2>
+      <p>Estas son las que más vemos al revisar un negocio, y cómo quedan después.
+        Ninguna es rara y ninguna es culpa tuya.</p>
+    </div>
+    <div class="ad">
+      <div class="ad-col ad-antes">
+        <p class="ad-t">Antes</p>
+        <h3>Como está hoy</h3>
+        <ul>
+          <li>Te buscan del celular y la página tarda en abrir</li>
+          <li>Para escribirte hay que copiar el número a mano</li>
+          <li>Tu ficha de Google la llenó Google, no tú</li>
+          <li>Compartes el enlace por WhatsApp y sale pelado, sin imagen</li>
+          <li>El horario está en la página pero no donde Google lo lee</li>
+        </ul>
+      </div>
+      <div class="ad-col ad-desp">
+        <p class="ad-t">Después</p>
+        <h3>Como queda</h3>
+        <ul>
+          <li>Construida para abrir rápido en datos móviles</li>
+          <li>WhatsApp y llamada de un toque, arriba y abajo</li>
+          <li>Tu ficha con tus horas, tus fotos y tu categoría correcta</li>
+          <li>El enlace sale con tu imagen y tu nombre</li>
+          <li>El horario marcado para que Google lo entienda</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section id="servicios">
   <div class="env">
     <div class="sec-t">
-      <div class="eti">Servicios</div>
+      <p class="rot">Servicios</p>
       <h2>Lo que hacemos</h2>
       <p>Todo está pensado para negocios pequeños de Puerto Rico. Nada de paquetes de
         corporación que no vas a usar.</p>
@@ -410,8 +618,8 @@ footer{border-top:1px solid var(--lin-f);padding:50px 0 36px;margin-top:24px}
           sea de un toque.</p>
         <ul>
           <li>Botón de WhatsApp y de llamada</li>
-          <li>Carga en menos de 3 segundos</li>
-          <li>Se ve bien en cualquier teléfono</li>
+          <li>Construida para abrir rápido en datos móviles</li>
+          <li>Se ajusta al tamaño de pantalla del teléfono</li>
           <li>Lista para que Google la lea</li>
         </ul>
       </div>
@@ -422,7 +630,7 @@ footer{border-top:1px solid var(--lin-f);padding:50px 0 36px;margin-top:24px}
           <li>Perfil de Google Business</li>
           <li>Ficha de negocio local</li>
           <li>Reseñas: cómo pedirlas y manejarlas</li>
-          <li>Aparecer en búsquedas de tu área</li>
+          <li>Tu ficha preparada para las búsquedas de tu área</li>
         </ul>
       </div>
       <div class="card">
@@ -437,12 +645,12 @@ footer{border-top:1px solid var(--lin-f);padding:50px 0 36px;margin-top:24px}
       </div>
     </div>
 
-    <div style="margin-top:46px">
-      <p style="color:var(--mut);margin-bottom:17px;font-size:16px">Trabajamos con:</p>
+    <div style="margin-top:48px">
+      <p class="apagado" style="margin-bottom:18px;font-size:16px">Trabajamos con:</p>
       <div class="ind">
         <span>Barberías y salones</span><span>Restaurantes</span><span>Gimnasios</span>
         <span>Talleres</span><span>Tiendas</span><span>Servicios a domicilio</span>
-        <span>Contratistas</span><span>Clinicas y consultorios</span><span>Repostería</span>
+        <span>Contratistas</span><span>Clínicas y consultorios</span><span>Repostería</span>
       </div>
     </div>
   </div>
@@ -451,8 +659,8 @@ footer{border-top:1px solid var(--lin-f);padding:50px 0 36px;margin-top:24px}
 <section>
   <div class="env">
     <div class="porq">
-      <div class="eti">Por qué nosotros</div>
-      <h2>Te decimos qué está roto<br>antes de cobrarte nada.</h2>
+      <p class="rot">Por qué nosotros</p>
+      <h2>Te decimos qué está roto antes de cobrarte nada.</h2>
       <div class="porq-g">
         <div>
           <h3>Herramientas propias</h3>
@@ -482,11 +690,7 @@ footer{border-top:1px solid var(--lin-f);padding:50px 0 36px;margin-top:24px}
 <section id="precios">
   <div class="env">
     <div class="sec-t">
-      <div class="eti">Precios</div>
-      <!-- 2026-08-07: decia "Sin cotizacion, sin misterio". Con el modelo nuevo
-           (base + lo que lo hace mas grande) SI hay que cotizar secciones y fotos,
-           asi que prometer "sin cotizacion" se contradice con la propia tabla de
-           abajo. Lo honesto es decir que el precio se sabe de entrada. -->
+      <p class="rot">Precios</p>
       <h2>Precios claros, sin misterio</h2>
       <p>Sabes de dónde parte antes de hablar con nadie. Si tu negocio necesita más,
         te decimos exactamente cuánto suma y por qué.</p>
@@ -505,12 +709,7 @@ footer{border-top:1px solid var(--lin-f);padding:50px 0 36px;margin-top:24px}
         <a href="#contacto" class="btn btn-s" aria-label="Pedir la auditoría gratis">Pedirla</a>
       </div>
       <div class="p dest">
-        <span class="tag">MÁS PEDIDO</span>
-        <!-- 2026-08-07: decia "$800 - $2,500". Un rango CERRADO deja fuera al de
-             $650 y al de $3,900, o sea que se anunciaba un precio que despues no se
-             cotizaba, justo el descuadre que DACO trata como enganoso. "Desde $650"
-             contiene todos los casos. El modelo real esta en PAQUETES.md: base $650
-             mas adders por seccion y por fotos. -->
+        <span class="tag">RECOMENDADO</span>
         <h3 class="t">Página web</h3>
         <div class="v">Desde $650</div>
         <div class="d">Pago único, según el tamaño</div>
@@ -520,20 +719,15 @@ footer{border-top:1px solid var(--lin-f);padding:50px 0 36px;margin-top:24px}
           <li>Tu ficha de Google al día</li>
           <li>Sistema de reseñas con tarjeta</li>
           <li>Tu WhatsApp montado para que conteste solo</li>
-          <!-- 2026-08-07: se anade "a tu nombre". El dominio lo paga el cliente
-               (~$12/ano) y va a SU nombre, y eso estaba en PAQUETES.md y en la
-               propuesta pero NO en el sitio. Callarlo hasta la propuesta es una
-               sorpresa de precio, que es justo lo que este negocio dice que no hace. -->
-          <li>Dominio y hospedaje configurados (el dominio va a tu nombre, ~$12/año)</li>
+          <li>Dominio y hospedaje configurados (el dominio va a tu nombre y cuesta
+            unos $12 al año, que le pagas tú al registrador)</li>
         </ul>
         <a href="#contacto" class="btn btn-p" aria-label="Empezar con la página web desde $650">Empezar</a>
       </div>
       <div class="p">
         <h3 class="t">Mensualidad</h3>
-        <!-- 2026-08-07: decia "$150 - $500". El plan Cuido es $85 y quedaba fuera
-             del rango anunciado. Ver PAQUETES.md: $85 / $250 / $500. -->
-        <div class="v">$85<small> &ndash; $500/mes</small></div>
-        <div class="d">Para que no se quede parada</div>
+        <div class="v">Desde $85<small>/mes</small></div>
+        <div class="d">Para que no se quede parada. Según lo que incluya.</div>
         <ul>
           <li>Cambios y mantenimiento</li>
           <li>Contenido y publicaciones</li>
@@ -544,49 +738,33 @@ footer{border-top:1px solid var(--lin-f);padding:50px 0 36px;margin-top:24px}
         <a href="#contacto" class="btn btn-s" aria-label="Hablar del plan mensual desde $85 al mes">Hablemos</a>
       </div>
     </div>
-    <p style="color:var(--mut);font-size:15px;margin-top:24px">
-      Manejo de anuncios pagados: 15% de lo que inviertas, mínimo $300 al mes.</p>
+    <p class="apagado" style="font-size:15px;margin-top:26px">
+      Manejo de anuncios pagados: 15% de lo que inviertas, desde $300 al mes.</p>
   </div>
 </section>
 
 <section id="contacto">
   <div class="env">
     <div class="cta">
-      <div class="eti" style="justify-content:center">Empieza aquí</div>
-      <h2>Vamos a ver qué está<br>fallando en tu negocio</h2>
-      <!-- 2026-08-07 (2da vuelta): WhatsApp VUELVE. Se habia sacado esa tarde porque
-           el perfil del numero decia "Pit Stop / Mecanico a domicilio". Roberto lo
-           corrigio: el perfil de WhatsApp Business ya describe a OUTRANK y apunta a
-           outrankpr.com. Su razon para volver, textual: "aqui la gente escribe por
-           WhatsApp". Es el canal del pais y pelear con eso pierde leads. -->
+      <p class="rot centro">Empieza aquí</p>
+      <h2>Vamos a ver qué está fallando en tu negocio</h2>
       <p>Déjanos el enlace de tu página y te escribimos por WhatsApp.
         Gratis y sin compromiso.</p>
 
       <form class="form" action="https://formsubmit.co/support@outrankpr.com" method="POST">
         <input type="hidden" name="_subject" value="Nueva auditoría pedida desde outrankpr.com">
         <input type="hidden" name="_next" value="https://outrankpr.com/gracias.html">
-        <!-- Sin captcha: FormSubmit lo mete por defecto y manda al que llena el
-             formulario a una pantalla suya a probar que no es robot. Eso pierde
-             leads. El campo trampa _honey de abajo ya atrapa a los bots. -->
         <input type="hidden" name="_captcha" value="false">
-        <!-- Los datos llegan en tabla, para poder leerlos del telefono -->
         <input type="hidden" name="_template" value="table">
         <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
         <label for="n">Tu nombre</label>
-        <input id="n" name="nombre" type="text" required minlength="2" autocomplete="name" placeholder="Como te llamas">
-        <!-- 2026-08-07: type="tel" NO valida nada por si solo, acepta hasta una
-             letra suelta. El patron exige 10 digitos de verdad (permitiendo
-             espacios, guiones, parentesis y +). Sin esto se podia mandar "x" como
-             WhatsApp, dejar el correo vacio, y quedaba un lead IMPOSIBLE de
-             contestar mientras gracias.html le prometia que se le iba a escribir. -->
+        <input id="n" name="nombre" type="text" required minlength="2" autocomplete="name" placeholder="Cómo te llamas">
         <label for="w">WhatsApp</label>
         <input id="w" name="whatsapp" type="tel" required autocomplete="tel"
                pattern="(?=(?:\D*\d){10,})[\d\s\(\)\+\-]+"
-               title="Escribe tu numero con area, por ejemplo 787-000-0000"
+               title="Escribe tu número con área, por ejemplo 787-000-0000"
                placeholder="787-000-0000">
-        <!-- El correo se queda pero SIN required: es la segunda via para no perder
-             un lead si el numero viene mal escrito. Obligarlo mete friccion. -->
-        <label for="e">Tu correo <span style="color:var(--mut);font-weight:400">(opcional)</span></label>
+        <label for="e">Tu correo <span class="apagado" style="font-weight:400;text-transform:none;letter-spacing:0">(opcional)</span></label>
         <input id="e" name="correo" type="email" autocomplete="email" placeholder="tucorreo@ejemplo.com">
         <label for="u">Página de tu negocio</label>
         <input id="u" name="pagina" type="text" required placeholder="tunegocio.com (o escribe: no tengo)">
@@ -608,18 +786,26 @@ footer{border-top:1px solid var(--lin-f);padding:50px 0 36px;margin-top:24px}
   <div class="env">
     <div class="pie">
       <div>
-        <a href="#top" class="logo">OUT<i>RANK</i></a>
-        <p style="margin-top:11px;max-width:290px">Mercadeo digital y automatización para
+        <a href="#top" class="marca" aria-label="OUTRANK, inicio">
+          <svg width="30" height="30" viewBox="0 0 100 100" aria-hidden="true" focusable="false">
+            <path d="M39.84 9.25 A42 42 0 0 0 39.84 90.75" fill="none" stroke="#4C5351"
+                  stroke-width="10" stroke-dasharray="11 9.08" stroke-linecap="butt"/>
+            <path d="M50 8 A42 42 0 0 1 50 92 Z" fill="#00857A"/>
+            <rect x="46.6" y="8" width="6.8" height="84" fill="#16211F"/>
+          </svg>
+          <span class="wm">OUTRANK<i>PR</i></span>
+        </a>
+        <p style="margin-top:12px;max-width:290px">Mercadeo digital y automatización para
           negocios pequeños en Puerto Rico.</p>
       </div>
       <div class="pie-c">
-        <p style="color:var(--tx);font-weight:600">Contacto</p>
+        <p class="tit">Contacto</p>
         <a href="https://wa.me/17874546513">WhatsApp: 787-454-6513</a>
         <a href="tel:+17874546513">Teléfono: 787-454-6513</a>
         <a href="mailto:support@outrankpr.com">support@outrankpr.com</a>
       </div>
       <div class="pie-c">
-        <p style="color:var(--tx);font-weight:600">Horario</p>
+        <p class="tit">Horario</p>
         <p>Lunes a viernes: 8:00 am &ndash; 6:00 pm</p>
         <p>Sábado: 9:00 am &ndash; 2:00 pm</p>
         <p>Bayamón, Puerto Rico</p>

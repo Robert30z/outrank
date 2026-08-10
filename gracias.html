@@ -4,52 +4,124 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Recibido | OUTRANK</title>
-<meta name="description" content="Recibimos tu solicitud de auditoría. Te escribimos por WhatsApp con el informe completo de tu página.">
+<meta name="description" content="Recibimos tu solicitud de auditoría. Te escribimos por WhatsApp con lo que encontramos.">
 <meta name="robots" content="noindex">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%230A0B0D'/><path d='M26 68V32h12l12 22 12-22h12v36H62V48L52 66h-4L38 48v20z' fill='%23C6F73A'/></svg>">
+<meta name="theme-color" content="#D2D6D4">
+
+<link rel="preload" href="fuentes/worksans-var.woff2" as="font" type="font/woff2" crossorigin>
+
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='12' fill='%23D2D6D4'/><path d='M39.84 9.25 A42 42 0 0 0 39.84 90.75' fill='none' stroke='%234C5351' stroke-width='10' stroke-dasharray='11 9.08'/><path d='M50 8 A42 42 0 0 1 50 92 Z' fill='%2300857A'/><rect x='46.6' y='8' width='6.8' height='84' fill='%2316211F'/></svg>">
+
 <style>
+/* OUTRANK · direccion C. Hermana de index.html y de generar-posts.js:
+   misma paleta, misma tipografia, mismo logo. */
+@font-face{
+  font-family:'Work Sans';
+  src:url('fuentes/worksans-var.woff2') format('woff2-variations');
+  font-weight:100 900;font-style:normal;font-display:swap;
+}
+
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
-:root{--bg:#0A0B0D;--sup:#131519;--lin:#252932;--tx:#F4F6F9;--mut:#8D97A6;--ac:#C6F73A;--ac2:#9BD117}
-body{background:var(--bg);color:var(--tx);min-height:100vh;display:flex;align-items:center;justify-content:center;
-  padding:32px 22px;font:17px/1.65 -apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif}
-.caja{max-width:560px;width:100%;text-align:center;position:relative}
-.caja::before{content:'';position:absolute;top:-190px;left:50%;transform:translateX(-50%);width:520px;height:520px;
-  max-width:110vw;background:radial-gradient(circle,rgba(198,247,58,.12),transparent 68%);pointer-events:none}
-.tic{width:76px;height:76px;border-radius:50%;background:var(--ac);color:#0A0B0D;font-size:38px;font-weight:800;
-  display:flex;align-items:center;justify-content:center;margin:0 auto 30px;position:relative}
-h1{font-size:clamp(30px,6vw,44px);font-weight:800;letter-spacing:-.03em;line-height:1.1;margin-bottom:18px;position:relative}
-p{color:var(--mut);font-size:18px;position:relative}
-.pasos{background:var(--sup);border:1px solid var(--lin);border-radius:15px;padding:26px 28px;margin:34px 0;text-align:left;position:relative}
-.pasos h2{font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--ac);margin-bottom:16px}
-.pasos ol{list-style:none;counter-reset:n;display:flex;flex-direction:column;gap:14px}
-.pasos li{counter-increment:n;padding-left:38px;position:relative;font-size:16px;color:var(--mut)}
-.pasos li::before{content:counter(n);position:absolute;left:0;top:0;width:25px;height:25px;border-radius:7px;
-  background:var(--lin);color:var(--tx);display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:700}
-.btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;position:relative}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:15px 28px;border-radius:11px;
-  font-size:16px;font-weight:700;text-decoration:none;text-align:center}
-.btn:focus-visible{outline:3px solid var(--ac);outline-offset:3px}
-.btn-p{background:var(--ac);color:#0A0B0D}
-.btn-p:hover{background:var(--ac2)}
-.btn-s{color:var(--tx);border:1.5px solid var(--lin)}
-.btn-s:hover{border-color:var(--ac);color:var(--ac)}
-.logo{display:inline-flex;align-items:center;min-height:44px;margin-top:38px;font-size:20px;font-weight:800;
-  letter-spacing:-.05em;text-decoration:none;color:var(--tx);position:relative}
-.logo i{font-style:normal;color:var(--ac)}
+
+:root{
+  color-scheme:light;
+  --bg:#D2D6D4;
+  --wash:#C2C7C5;
+  --tx:#16211F;
+  --mut:#4C5351;
+  --ac:#00857A;      /* solo rellena, no aguanta texto */
+  --ac-tx:#00544C;   /* el unico verde que lleva letra */
+  --lin:rgba(22,33,31,.15);
+  --lin-f:rgba(22,33,31,.30);
+  --barra:6px;
+}
+
+/* 100dvh y no 100vh: en Safari de iPhone la barra del navegador entra y sale y
+   con vh la caja salta de alto a mitad de scroll. */
+body{
+  background:var(--bg);color:var(--tx);
+  min-height:100dvh;display:flex;align-items:center;justify-content:center;
+  padding:40px 22px;
+  font:17px/1.66 'Work Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;
+  font-synthesis-weight:none;-webkit-font-smoothing:antialiased;
+}
+svg{display:block}
+
+/* La caja lleva la division antes/despues de la marca: la franja del "antes"
+   a la izquierda y la barra del cambio en el medio. Aqui significa algo real,
+   porque el formulario acaba de cruzar esa linea. */
+.caja{max-width:620px;width:100%;position:relative;isolation:isolate;
+  background:var(--bg);padding:clamp(30px,5vw,52px);
+  border:1px solid var(--lin-f)}
+.caja::before{content:'';position:absolute;left:0;top:0;bottom:0;width:50%;
+  background:var(--wash);z-index:0}
+.caja > *{position:relative;z-index:1}
+.corte{position:absolute;left:50%;top:0;height:96px;width:var(--barra);
+  background:var(--tx);transform:translateX(calc(var(--barra) / -2));z-index:0}
+@media(max-width:560px){
+  .caja::before{width:100%;top:auto;height:140px;bottom:0}
+  .corte{display:none}
+}
+
+.rot{font-size:12px;letter-spacing:.22em;text-transform:uppercase;
+  color:var(--ac-tx);font-weight:600;margin-bottom:18px}
+
+h1{font-size:clamp(31px,5.4vw,46px);font-weight:600;letter-spacing:-.035em;
+  line-height:1.08;margin-bottom:18px;text-wrap:balance}
+.sub{color:var(--mut);font-size:18px;max-width:44ch}
+
+.pasos{background:var(--bg);border:1px solid var(--lin-f);
+  border-left:var(--barra) solid var(--tx);
+  padding:26px 28px;margin:36px 0 32px;text-align:left}
+.pasos h2{font-size:12px;letter-spacing:.2em;text-transform:uppercase;
+  color:var(--ac-tx);margin-bottom:18px;font-weight:600}
+.pasos ol{list-style:none;counter-reset:n;display:flex;flex-direction:column;gap:16px}
+.pasos li{counter-increment:n;padding-left:36px;position:relative;
+  font-size:16px;color:var(--tx);opacity:.88}
+.pasos li::before{content:'0' counter(n);position:absolute;left:0;top:1px;
+  color:var(--ac-tx);font-size:13px;font-weight:600;letter-spacing:.1em;
+  font-variant-numeric:tabular-nums}
+
+.btns{display:flex;gap:13px;flex-wrap:wrap;margin-bottom:8px}
+.btn{display:inline-flex;align-items:center;justify-content:center;
+  min-height:54px;padding:15px 28px;border-radius:3px;
+  font-size:16px;font-weight:600;text-decoration:none;text-align:center;
+  font-family:inherit;
+  transition:transform .2s cubic-bezier(.32,.72,0,1),background-color .2s,box-shadow .2s,color .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn:active{transform:translateY(0) scale(.99)}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--tx);outline-offset:3px;border-radius:3px}
+.btn-p{background:var(--tx);color:var(--bg)}
+.btn-p:hover{background:var(--ac-tx);color:#fff}
+.btn-s{color:var(--tx);box-shadow:inset 0 0 0 1.5px var(--lin-f)}
+.btn-s:hover{box-shadow:inset 0 0 0 1.5px var(--tx)}
+
+.marca{display:inline-flex;align-items:center;gap:12px;min-height:44px;
+  margin-top:34px;text-decoration:none}
+.marca .wm{font-size:21px;font-weight:600;letter-spacing:-.035em;color:var(--tx)}
+.marca .wm i{font-style:normal;color:var(--ac-tx)}
+
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{transition-duration:.01ms !important;animation-duration:.01ms !important}
+}
 </style>
 </head>
 <body>
 <main class="caja">
-  <div class="tic">&#10003;</div>
-  <h1>Recibido.<br>Ya estamos en eso.</h1>
-  <p>Ya tenemos tu solicitud. No hay nada más que hacer de tu parte.</p>
+  <div class="corte" aria-hidden="true"></div>
+
+  <p class="rot">Recibido</p>
+  <h1>Ya estamos en eso.</h1>
+  <p class="sub">Tenemos tu solicitud. No hay nada más que hacer de tu parte.</p>
 
   <div class="pasos">
     <h2>Qué sigue</h2>
     <ol>
       <li>Abrimos tu página en celular y en computadora y medimos los 21 puntos.</li>
-      <li>Te escribimos por WhatsApp con el informe completo.</li>
-      <li>Lo lees con calma. Si quieres que lo arreglemos, hablamos. Si no, el informe es tuyo igual.</li>
+      <li>Te escribimos por WhatsApp con lo que encontramos y cómo te comparas
+        con los de tu pueblo.</li>
+      <li>Lo lees con calma. Si nos contestas, te pasamos el informe completo con
+        el arreglo de cada cosa. Si no, lo que te mandamos es tuyo igual.</li>
     </ol>
   </div>
 
@@ -58,7 +130,15 @@ p{color:var(--mut);font-size:18px;position:relative}
     <a class="btn btn-s" href="./">Volver</a>
   </div>
 
-  <a href="./" class="logo">OUT<i>RANK</i></a>
+  <a href="./" class="marca" aria-label="OUTRANK, inicio">
+    <svg width="30" height="30" viewBox="0 0 100 100" aria-hidden="true" focusable="false">
+      <path d="M39.84 9.25 A42 42 0 0 0 39.84 90.75" fill="none" stroke="#4C5351"
+            stroke-width="10" stroke-dasharray="11 9.08" stroke-linecap="butt"/>
+      <path d="M50 8 A42 42 0 0 1 50 92 Z" fill="#00857A"/>
+      <rect x="46.6" y="8" width="6.8" height="84" fill="#16211F"/>
+    </svg>
+    <span class="wm">OUTRANK<i>PR</i></span>
+  </a>
 </main>
 </body>
 </html>
