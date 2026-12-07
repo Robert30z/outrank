@@ -3,31 +3,29 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>OUTRANK | Mercadeo digital para negocios en Puerto Rico</title>
-<meta name="description" content="Auditamos gratis la presencia digital de tu negocio y te decimos qué está fallando, con datos medidos. Páginas web y Google en Puerto Rico.">
+<title>OUTRANK | Páginas web y Google para negocios en Puerto Rico</title>
+<meta name="description" content="Hacemos la página de tu negocio, la preparamos para Google y la dejamos lista para que te escriban por WhatsApp. Si ya tienes una, te decimos gratis qué está fallando.">
 <link rel="canonical" href="https://outrankpr.com/">
-
+<link rel="preload" href="fuentes/BricolageGrotesque.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fuentes/worksans-var.woff2" as="font" type="font/woff2" crossorigin>
-
 <meta property="og:type" content="website">
-<meta property="og:title" content="OUTRANK | Mercadeo digital para negocios en Puerto Rico">
-<meta property="og:description" content="Te decimos gratis qué está fallando en tu presencia digital, con datos medidos. Después lo arreglamos.">
+<meta property="og:title" content="OUTRANK | Páginas web y Google para negocios en Puerto Rico">
+<meta property="og:description" content="El mismo negocio, encontrable. Páginas web, Google y WhatsApp para negocios de Puerto Rico.">
 <meta property="og:image" content="https://outrankpr.com/og.png">
+<meta property="og:image:alt" content="OUTRANK: el mismo negocio, encontrable. Páginas web y Google en Puerto Rico.">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:url" content="https://outrankpr.com/">
 <meta property="og:locale" content="es_PR">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#D2D6D4">
-
+<meta name="theme-color" content="#111A18">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='12' fill='%23D2D6D4'/><path d='M39.84 9.25 A42 42 0 0 0 39.84 90.75' fill='none' stroke='%234C5351' stroke-width='10' stroke-dasharray='11 9.08'/><path d='M50 8 A42 42 0 0 1 50 92 Z' fill='%2300857A'/><rect x='46.6' y='8' width='6.8' height='84' fill='%2316211F'/></svg>">
-
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "ProfessionalService",
   "name": "OUTRANK",
-  "description": "Agencia de mercadeo digital y automatización para negocios pequeños en Puerto Rico.",
+  "description": "Páginas web, Google y automatización para negocios pequeños en Puerto Rico.",
   "url": "https://outrankpr.com/",
   "telephone": "+1-787-454-6513",
   "email": "support@outrankpr.com",
@@ -35,723 +33,527 @@
   "areaServed": { "@type": "State", "name": "Puerto Rico" },
   "address": { "@type": "PostalAddress", "addressLocality": "Bayamón", "addressRegion": "PR", "addressCountry": "PR" },
   "openingHoursSpecification": [
-    { "@type": "OpeningHoursSpecification",
-      "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"],
-      "opens": "08:00", "closes": "18:00" },
-    { "@type": "OpeningHoursSpecification",
-      "dayOfWeek": ["Saturday"], "opens": "09:00", "closes": "14:00" }
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "08:00", "closes": "18:00" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Saturday"], "opens": "09:00", "closes": "14:00" }
   ]
 }
 </script>
-
+<script>document.documentElement.classList.add('js')</script>
 <style>
-/* ===========================================================================
-   OUTRANK · direccion C "ANTES / DESPUES" (escogida 09-ago-2026).
-   Esta hoja es hermana de generar-posts.js: misma paleta, misma tipografia,
-   mismo logo. Si se cambia un token aqui hay que cambiarlo alla, o la pagina
-   y las 33 tarjetas de Instagram dejan de ser la misma marca.
-   El razonamiento va en el commit, no aqui: este archivo se sirve al publico.
-   =========================================================================== */
-
-@font-face{
-  font-family:'Work Sans';
-  src:url('fuentes/worksans-var.woff2') format('woff2-variations');
-  font-weight:100 900;
-  font-style:normal;
-  font-display:swap;
-}
+@font-face{font-family:'Bricolage';src:url('fuentes/BricolageGrotesque.woff2') format('woff2-variations');font-weight:200 800;font-display:swap}
+@font-face{font-family:'Work Sans';src:url('fuentes/worksans-var.woff2') format('woff2-variations');font-weight:100 900;font-display:swap}
 
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
-
-/* La paleta COMPLETA vive aqui, en :root sin condicion. Un color cuya unica
-   definicion viva dentro de un @media no aplica en el estado por defecto, que
-   es el que ve la mayoria. La marca es clara y se compromete: color-scheme
-   light evita que el navegador invierta nada por su cuenta. */
 :root{
   color-scheme:light;
-
-  --bg:#D2D6D4;      /* niebla · la mitad DESPUES */
-  --wash:#C2C7C5;    /* la mitad ANTES, mas oscura que el fondo */
-  --tx:#16211F;      /* tinta */
-  --mut:#4C5351;     /* secundario · 5.37:1 sobre niebla, 4.61:1 sobre wash */
-  --ac:#00857A;      /* SOLO RELLENA. 3.09:1: no aguanta texto, nunca */
-  --ac-tx:#00544C;   /* el UNICO verde que lleva letra. 6.03 / 5.17:1 */
-
-  --lin:rgba(22,33,31,.15);
-  --lin-f:rgba(22,33,31,.30);
-
-  --max:1180px;
-  --barra:6px;       /* el grosor de la linea del cambio */
+  --piedra:#D2D6D4; --wash:#C2C7C5; --claro:#E3E7E5;
+  --tinta:#16211F; --mut:#4C5351;
+  --ac:#00857A; --ac-tx:#00544C;
+  --noche:#111A18; --noche-2:#1A2522; --hueso:#E4E9E7; --mut-n:#9BA7A4; --ac-n:#45BBAB;
+  --lin:rgba(22,33,31,.14); --lin-f:rgba(22,33,31,.28); --lin-n:rgba(228,233,231,.12);
+  --max:1240px; --barra:6px;
+  --spring:cubic-bezier(.32,.72,0,1);
+  --disp:'Bricolage','Work Sans',system-ui,sans-serif;
 }
-
-/* En monitor grande un contenedor clavado flota con margenes enormes. El ancho
-   de LECTURA lo sigue limitando cada bloque por su cuenta con max-width en ch. */
-@media(min-width:1500px){ :root{--max:1340px} }
-@media(min-width:1800px){ :root{--max:1460px} }
-
+@media(min-width:1700px){:root{--max:1400px}}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{
-  background:var(--bg);
-  color:var(--tx);
-  font:17px/1.66 'Work Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;
-  font-synthesis-weight:none;
-  overflow-x:hidden;
-  -webkit-font-smoothing:antialiased;
-}
-img{max-width:100%;height:auto;display:block}
+body{background:var(--piedra);color:var(--tinta);font:17px/1.65 'Work Sans',system-ui,-apple-system,'Segoe UI',sans-serif;overflow-x:hidden;-webkit-font-smoothing:antialiased;font-synthesis-weight:none}
+img{max-width:100%;display:block}
 a{color:inherit}
-svg{display:block}
-
 .env{width:100%;max-width:var(--max);margin:0 auto;padding:0 24px}
-
-/* Salto al contenido: obligatorio para quien navega con teclado. */
-.saltar{position:absolute;left:-9999px;top:0;z-index:200;
-  background:var(--tx);color:var(--bg);padding:14px 20px;font-weight:600;
-  border-radius:0 0 4px 0;text-decoration:none}
+.saltar{position:absolute;left:-9999px;top:0;z-index:100;background:var(--hueso);color:var(--noche);padding:14px 20px;font-weight:600;text-decoration:none}
 .saltar:focus{left:0}
-/* main lleva tabindex="-1" para recibir el foco del salto. Sin esto el
-   navegador le dibuja un anillo alrededor de toda la pagina al llegar. */
 main:focus{outline:none}
 
-/* ---------- LA FIRMA: la division antes/despues ---------------------------
-   La mitad izquierda en wash es el ANTES, la derecha en niebla el DESPUES, y
-   la barra de tinta en el medio es el cambio. Es exactamente lo que hace cada
-   tarjeta de Instagram. El texto CRUZA la division a proposito: por eso la
-   franja va detras (z-index 0) y el contenido encima (position:relative). --- */
-.dividido{position:relative;isolation:isolate}
-.dividido::before{
-  content:'';position:absolute;left:0;top:0;bottom:0;width:50%;
-  background:var(--wash);z-index:0;
-}
-.dividido > *{position:relative;z-index:1}
+/* grano: fijo y sin eventos, nunca en un contenedor que hace scroll */
+body::after{content:'';position:fixed;inset:0;pointer-events:none;z-index:90;opacity:.05;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
 
-/* La barra del cambio. Solo baja una parte de la altura, no de tope a tope:
-   asi lee como una marca de corte y no como un borde de tabla. */
-.corte{position:absolute;left:50%;top:0;width:var(--barra);
-  background:var(--tx);transform:translateX(calc(var(--barra) / -2));z-index:0}
+h1,h2,h3{font-family:var(--disp);font-weight:700;line-height:1.02;letter-spacing:-.035em;text-wrap:balance}
+h2{font-size:clamp(38px,5.6vw,76px)}
+h3{font-size:22px;letter-spacing:-.02em;line-height:1.2;font-weight:650}
+p{text-wrap:pretty}
 
-/* ---------- tipografia ---------------------------------------------------
-   Una sola familia, como en las tarjetas, pero con dos tratamientos que no se
-   parecen: el display va pesado y con el tracking cerrado; el rotulo va en
-   mayusculas con el tracking muy abierto. El eje variable hace la separacion,
-   no una segunda fuente. --------------------------------------------------- */
-h1,h2,h3{font-weight:600;letter-spacing:-.03em;line-height:1.12;text-wrap:balance}
-h1{font-size:clamp(42px, 6.4vw, 82px);letter-spacing:-.042em;line-height:1.04}
-h2{font-size:clamp(31px, 4.2vw, 52px);letter-spacing:-.035em}
-h3{font-size:20px;letter-spacing:-.02em;line-height:1.25}
+.ceja{display:inline-flex;align-items:center;gap:10px;font:600 12px/1 'Work Sans';letter-spacing:.24em;text-transform:uppercase;color:var(--ac-tx)}
+.ceja::before{content:'';width:22px;height:var(--barra);background:var(--tinta)}
+.noche .ceja{color:var(--ac-n)} .noche .ceja::before{background:var(--hueso)}
 
-/* El rotulo de seccion: mismo tratamiento que "AUDITORIA EN VIVO" en las
-   tarjetas. Verde-texto, nunca el verde de relleno. */
-.rot{
-  font-size:12px;letter-spacing:.22em;text-transform:uppercase;
-  color:var(--ac-tx);font-weight:600;margin-bottom:20px;
-  display:flex;align-items:center;gap:14px;
-}
-.rot::after{content:'';flex:1;height:2px;background:var(--ac);max-width:110px;opacity:.5}
-.rot.centro{justify-content:center}
-.rot.centro::after{display:none}
+/* botones: isla con icono anidado */
+.btn{display:inline-flex;align-items:center;gap:14px;min-height:56px;padding:8px 8px 8px 26px;border-radius:999px;
+  font:600 16px/1 'Work Sans';text-decoration:none;border:0;cursor:pointer;
+  transition:transform .5s var(--spring),background-color .3s,color .3s,box-shadow .3s}
+.btn .ico{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;flex:none;transition:transform .5s var(--spring)}
+.btn .ico svg{width:16px;height:16px}
+.btn:hover .ico{transform:translate(3px,-2px) scale(1.06)}
+.btn:active{transform:scale(.98)}
+.btn-p{background:var(--ac-n);color:var(--noche)} .btn-p .ico{background:var(--noche);color:var(--ac-n)}
+.btn-p:hover{background:#5FCBBC}
+.btn-t{background:var(--tinta);color:var(--piedra)} .btn-t .ico{background:var(--ac);color:#fff}
+.btn-t:hover{background:var(--ac-tx)}
+.btn-s{background:transparent;color:inherit;box-shadow:inset 0 0 0 1.5px currentColor;padding-right:26px}
+.btn-s:hover{background:rgba(127,140,136,.14)}
+:focus-visible{outline:3px solid var(--ac-n);outline-offset:3px}
+.claro :focus-visible{outline-color:var(--tinta)}
+.claro .p.dest :focus-visible,.claro .b1 :focus-visible{outline-color:var(--ac-n)}
 
-.verde{color:var(--ac-tx)}
-.apagado{color:var(--mut)}
+/* ---------- nav isla ---------- */
+.nav-w{position:fixed;top:16px;left:0;right:0;z-index:50;display:flex;justify-content:center;padding:0 16px;pointer-events:none}
+.nav{pointer-events:auto;display:flex;align-items:center;gap:8px;padding:6px 6px 6px 18px;border-radius:999px;
+  background:rgba(17,26,24,.72);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);
+  box-shadow:inset 0 0 0 1px var(--lin-n),0 18px 40px -18px rgba(5,10,9,.6);color:var(--hueso);width:min(100%,920px);justify-content:space-between}
+.marca{display:inline-flex;align-items:center;gap:11px;text-decoration:none;min-height:44px}
+.marca .wm{font:700 19px/1 var(--disp);letter-spacing:-.02em}
+.marca .wm i{font-style:normal;color:var(--ac-n)}
+.nav-l{display:flex;gap:4px}
+.nav-l a{font-size:14.5px;font-weight:500;color:var(--mut-n);text-decoration:none;padding:12px 14px;border-radius:999px;transition:color .3s,background-color .3s}
+.nav-l a:hover{color:var(--hueso);background:rgba(228,233,231,.07)}
+.nav .btn{min-height:46px;padding:5px 5px 5px 18px;font-size:14.5px;gap:10px}
+.nav .btn .ico{width:36px;height:36px}
+@media(max-width:860px){.nav-l{display:none}}
 
-/* ---------- el logo: la O partida ---------------------------------------- */
-.marca{display:inline-flex;align-items:center;gap:13px;text-decoration:none;
-  min-height:44px}
-.marca .wm{font-size:23px;font-weight:600;letter-spacing:-.035em;color:var(--tx)}
-.marca .wm i{font-style:normal;color:var(--ac-tx)}
+/* ---------- hero: el escenario ---------- */
+.noche{background:var(--noche);color:var(--hueso)}
+.hero{position:relative;min-height:100dvh;padding:150px 0 90px;overflow:hidden;isolation:isolate}
+.hero::before{content:'';position:absolute;inset:0;z-index:-1;
+  background:radial-gradient(60% 50% at 78% 38%,rgba(69,187,171,.16),transparent 70%),radial-gradient(40% 40% at 10% 90%,rgba(69,187,171,.07),transparent 70%)}
+.hero-g{display:grid;grid-template-columns:1fr;gap:64px;align-items:center}
+@media(min-width:960px){.hero-g{grid-template-columns:1.08fr .92fr;gap:40px}}
+.hero h1{font-size:clamp(52px,8.4vw,124px);letter-spacing:-.045em;line-height:.94;margin:26px 0 0}
+.hero h1 .l2{display:block;color:var(--ac-n)}
+.hero .sub{font-size:clamp(17px,1.5vw,20px);color:var(--mut-n);max-width:44ch;margin:30px 0 40px}
+.hero .sub b{color:var(--hueso);font-weight:600}
+.hero-b{display:flex;gap:12px;flex-wrap:wrap}
+.hero .nota{margin-top:22px;font-size:14px;color:var(--mut-n)}
 
-/* ---------- botones: 54px de alto, se pulsan con el dedo ----------------- */
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;
-  min-height:54px;padding:15px 30px;border-radius:3px;
-  font-size:17px;font-weight:600;letter-spacing:.01em;
-  text-decoration:none;border:0;cursor:pointer;text-align:center;
-  font-family:inherit;
-  transition:transform .2s cubic-bezier(.32,.72,0,1),background-color .2s,border-color .2s,color .2s}
-.btn:hover{transform:translateY(-2px)}
-.btn:active{transform:translateY(0) scale(.99)}
-/* Foco visible con tinta: 11.25:1, se ve sobre las dos mitades. */
-.btn:focus-visible,a:focus-visible,input:focus-visible,button:focus-visible{
-  outline:3px solid var(--tx);outline-offset:3px;border-radius:3px}
+/* el comparador: la firma. Antes a la izquierda, despues a la derecha, la barra de tinta es el cambio */
+.escena{position:relative;display:flex;justify-content:center}
+.marco{position:relative;width:min(340px,82vw);padding:8px;border-radius:52px;background:rgba(228,233,231,.06);box-shadow:inset 0 0 0 1px var(--lin-n),0 50px 90px -40px rgba(0,0,0,.7)}
+.telefono{position:relative;border-radius:44px;overflow:hidden;background:#0A100F;padding:10px;box-shadow:inset 0 1px 1px rgba(255,255,255,.12)}
+.pantalla{position:relative;aspect-ratio:390/844;border-radius:34px;overflow:hidden;background:var(--claro)}
+.capa{position:absolute;inset:0}
+.despues{clip-path:inset(0 0 0 var(--pos,50%))}
+.despues img{width:100%;height:100%;object-fit:cover;object-position:top}
+.despues::after{content:'';position:absolute;inset:0;box-shadow:inset 8px 0 18px -10px rgba(0,0,0,.35)}
+.antes{background:#ECEEED;color:#59605E;font-size:11px;padding:46px 16px 0;display:flex;flex-direction:column;gap:12px}
+.ig-top{display:flex;align-items:center;gap:12px}
+.ig-av{width:58px;height:58px;border-radius:50%;background:linear-gradient(135deg,#C9CECC,#B4BAB8);flex:none}
+.ig-n b{display:block;font:600 13px 'Work Sans';color:#3B4240}
+.ig-st{display:flex;gap:14px;margin-top:4px}
+.ig-bio{line-height:1.45}
+.ig-bio s{color:#5F6664}
+.ig-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:3px;margin:0 -16px}
+.ig-grid i{aspect-ratio:1;background:#D5D9D7}
+.ig-grid i:nth-child(3n+2){background:#CDD2D0}
+.goo{margin-top:auto;margin-bottom:18px;background:#fff;border-radius:14px;padding:12px 14px;box-shadow:0 4px 14px -6px rgba(0,0,0,.18)}
+.goo small{display:block;color:#5F6664;font-size:10px}
+.goo b{font:600 12px 'Work Sans';color:#3B4240}
+.goo span{display:block;color:#8E3A34;margin-top:3px}
+.barra-c{position:absolute;top:0;bottom:0;left:var(--pos,50%);width:var(--barra);margin-left:calc(var(--barra)/-2);background:var(--noche);pointer-events:none}
+.tirador{position:absolute;top:50%;left:50%;width:46px;height:46px;margin:-23px 0 0 -23px;border-radius:50%;background:var(--noche);color:var(--ac-n);display:grid;place-items:center;box-shadow:0 0 0 4px rgba(69,187,171,.35)}
+.tirador svg{width:20px;height:20px}
+.rot-e{position:absolute;top:16px;font:700 9.5px/1 'Work Sans';letter-spacing:.2em;padding:6px 9px;border-radius:999px;pointer-events:none;z-index:2}
+.rot-e.a{left:14px;background:rgba(17,26,24,.08);color:#4C5351}
+.rot-e.d{right:14px;background:var(--noche);color:var(--ac-n)}
+.rango{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;z-index:3;margin:0;touch-action:pan-y}
+.rango:focus-visible ~ .barra-c .tirador{box-shadow:0 0 0 4px var(--ac-n),0 0 0 8px rgba(69,187,171,.35)}
+.pie-e{position:absolute;bottom:-46px;left:0;right:0;text-align:center;font-size:13px;color:var(--mut-n)}
 
-/* Primario: tinta solida con la niebla encima. 11.25:1. Es el mismo boton
-   OUTRANKPR.COM que cierra cada tarjeta. */
-.btn-p{background:var(--tx);color:var(--bg)}
-.btn-p:hover{background:var(--ac-tx);color:#fff}
-/* Secundario: sin relleno, borde de tinta. */
-.btn-s{background:transparent;color:var(--tx);box-shadow:inset 0 0 0 1.5px var(--lin-f)}
-.btn-s:hover{box-shadow:inset 0 0 0 1.5px var(--tx)}
+/* ---------- cinta de datos ---------- */
+.cinta{border-top:1px solid var(--lin-n);margin-top:90px;padding-top:28px;display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
+@media(min-width:760px){.cinta{grid-template-columns:repeat(4,1fr)}}
+.cinta b{display:block;font:700 clamp(34px,3.6vw,48px)/1 var(--disp);letter-spacing:-.04em;color:var(--hueso);font-variant-numeric:tabular-nums}
+.cinta span{display:block;margin-top:8px;font-size:13.5px;color:var(--mut-n);max-width:22ch}
 
-/* ---------- barra de arriba --------------------------------------------- */
-header{position:sticky;top:0;z-index:50;
-  background:color-mix(in srgb, var(--bg) 88%, transparent);
-  backdrop-filter:blur(14px);
-  border-bottom:1px solid var(--lin)}
-/* color-mix no existe en navegadores viejos y ahi el header saldria sin fondo,
-   con el texto de la pagina pasandole por debajo al hacer scroll. */
-@supports not (background:color-mix(in srgb,#000 50%,transparent)){
-  header{background:var(--bg)}
-}
-.nav{display:flex;align-items:center;justify-content:space-between;gap:20px;height:76px}
-.nav-l{display:flex;gap:34px;align-items:center}
-.nav-l a{font-size:15px;color:var(--mut);text-decoration:none;font-weight:500;
-  padding:11px 0;border-bottom:2px solid transparent;
-  transition:color .2s,border-color .2s}
-.nav-l a:hover{color:var(--tx);border-bottom-color:var(--ac)}
-@media(max-width:900px){.nav-l{display:none}}
+/* ---------- secciones claras ---------- */
+section{scroll-margin-top:96px}
+.sec{padding:clamp(96px,12vw,160px) 0 clamp(104px,13vw,176px)}
+.sec-t{display:grid;gap:22px;margin-bottom:64px;max-width:820px}
+.sec-t p:not(.ceja){color:var(--mut);font-size:19px;max-width:56ch}
 
-/* ---------- portada ------------------------------------------------------
-   El hero va en dos columnas iguales y el contenedor esta centrado, asi que
-   el 50% del viewport (donde cae la franja y la barra) coincide exactamente
-   con la separacion de las columnas. Eso importa: la primera version tenia el
-   titular a todo el ancho y la barra le caia encima del punto de "Gratis.",
-   como si lo tachara, y toda la mitad derecha quedaba vacia. Un hero cuya
-   mitad "DESPUES" esta en blanco contradice lo que dice la marca. --------- */
-.hero{padding:96px 0 84px;overflow:hidden}
-.hero .corte{height:min(300px, 40%)}
-.hero-g{display:grid;grid-template-columns:1fr;gap:44px;align-items:center}
-@media(min-width:900px){
-  .hero-g{grid-template-columns:1fr 1fr;gap:0}
-  .hero-izq{padding-right:56px}
-  .hero-der{padding-left:56px}
-}
-.hero h1{max-width:12ch}
-.hero .sub{font-size:clamp(17px,1.7vw,20px);color:var(--mut);max-width:46ch;margin:28px 0 36px}
-.hero-b{display:flex;gap:14px;flex-wrap:wrap}
-/* En celular cada boton toma su ancho natural y quedan de largos distintos,
-   uno debajo del otro, como si estuvieran mal alineados. Al ancho completo
-   forman una columna limpia y el area de toque es mayor. */
-@media(max-width:520px){ .hero-b{display:grid;grid-template-columns:1fr} }
-.hero .nota{margin-top:22px;font-size:14.5px;color:var(--mut)}
-@media(max-width:899px){
-  /* En una columna la division no tiene donde caer con sentido: al 50% parte
-     el titular por la mitad de una palabra, y como banda al pie cortaba la
-     tira de datos en dos con una franja que no significaba nada (ademas de
-     dejar el texto secundario a 4.61:1 en vez de 5.37:1). Aqui la marca la
-     llevan el logo, la barra de tinta de la muestra y la seccion
-     ANTES / DESPUES, que apilada si funciona. */
-  .hero.dividido::before{display:none}
-  .hero .corte{display:none}
-}
+/* trabajos */
+.caso{display:grid;grid-template-columns:1fr;gap:20px;padding:8px;border-radius:40px;background:rgba(22,33,31,.05);box-shadow:inset 0 0 0 1px var(--lin)}
+.caso-in{border-radius:32px;background:var(--claro);padding:clamp(28px,4vw,56px);display:grid;grid-template-columns:1fr;gap:48px;overflow:hidden;box-shadow:inset 0 1px 1px rgba(255,255,255,.6)}
+@media(min-width:960px){.caso-in{grid-template-columns:.9fr 1.1fr;align-items:center}}
+.caso-txt h3{font-size:clamp(40px,4.6vw,64px);letter-spacing:-.04em;line-height:1;margin:18px 0 8px}
+.caso-txt .tipo{color:var(--mut);font-size:17px}
+.caso-dl{margin:30px 0 34px;border-top:1px solid var(--lin-f)}
+.caso-dl div{display:grid;grid-template-columns:130px 1fr;gap:16px;padding:14px 0;border-bottom:1px solid var(--lin);font-size:15.5px}
+.caso-dl dt{color:var(--mut)}
+.caso-dl dd{color:var(--tinta);font-weight:500}
+.fila-tel{display:flex;gap:18px;justify-content:center;align-items:flex-start}
+.mini{flex:1;max-width:210px;padding:6px;border-radius:34px;background:#0A100F;box-shadow:0 40px 60px -34px rgba(17,26,24,.55)}
+.mini img{border-radius:28px;aspect-ratio:390/844;object-fit:cover;object-position:top;width:100%;height:auto}
+.mini:nth-child(2){margin-top:46px}
+.mini:nth-child(3){margin-top:12px}
+@media(max-width:620px){.mini:nth-child(3){display:none}.mini:nth-child(2){margin-top:30px}}
+.vacante{margin-top:20px;border:2px dashed var(--lin-f);border-radius:32px;padding:clamp(26px,3.6vw,44px);display:flex;flex-wrap:wrap;gap:20px 32px;align-items:center;justify-content:space-between}
+.vacante h3{font-size:clamp(24px,2.4vw,32px)}
+.vacante p{color:var(--mut);margin-top:6px;max-width:52ch}
 
-/* La muestra del informe: le da contenido a la mitad viva y ensena de una lo
-   que se entrega. Va rotulada como EJEMPLO y con los datos declarados
-   simulados: nunca se ensena el negocio de nadie sin permiso, y un numero
-   inventado que parezca real es justo lo que este negocio dice que no hace. */
-.muestra{background:var(--bg);border:1px solid var(--lin-f);
-  border-top:var(--barra) solid var(--tx);padding:28px 28px 24px}
-.muestra-t{font-size:11px;letter-spacing:.2em;text-transform:uppercase;
-  color:var(--mut);font-weight:600;margin-bottom:20px;
-  display:flex;align-items:center;justify-content:space-between;gap:12px}
-.muestra-t b{color:var(--tx);font-weight:600}
-.muestra-n{display:flex;align-items:baseline;gap:10px;margin-bottom:24px}
-.muestra-n b{font-size:52px;font-weight:600;letter-spacing:-.05em;line-height:1;
-  color:var(--tx);font-variant-numeric:tabular-nums}
-.muestra-n span{font-size:15px;color:var(--mut)}
-.muestra ul{list-style:none;display:flex;flex-direction:column;gap:13px;
-  border-top:1px solid var(--lin);padding-top:20px}
-.muestra li{font-size:15px;padding-left:30px;position:relative;color:var(--tx)}
-/* La diferencia entre hallazgo y acierto NO puede depender solo del color:
-   la vineta del fallo es punteada y la del acierto solida, igual que el arco
-   muerto y el arco vivo del logo. Se distingue en blanco y negro. */
-.muestra li::before{content:'';position:absolute;left:0;top:10px;width:18px;height:2px}
-.muestra li.mal{color:var(--mut)}
-.muestra li.mal::before{
-  background:repeating-linear-gradient(90deg,var(--mut) 0 4px,transparent 4px 7px)}
-.muestra li.bien::before{background:var(--ac)}
-.muestra-pie{margin-top:22px;padding-top:16px;border-top:1px solid var(--lin);
-  font-size:12.5px;color:var(--mut);line-height:1.5}
-
-/* la tira de datos: la lectura del instrumento */
-.tira{display:flex;flex-wrap:wrap;gap:0;margin-top:62px;
-  border-top:2px solid var(--tx)}
-.tira div{padding:26px 40px 0 0;margin-right:40px;
-  border-right:1px solid var(--lin);flex:0 1 auto}
-.tira div:last-child{border-right:0;margin-right:0}
-.tira b{display:block;font-size:clamp(38px,4.4vw,48px);font-weight:600;
-  letter-spacing:-.045em;line-height:1;font-variant-numeric:tabular-nums;
-  color:var(--tx)}
-.tira div:first-child b{color:var(--ac-tx)}
-.tira span{display:block;margin-top:9px;font-size:13px;color:var(--mut);
-  letter-spacing:.04em;max-width:20ch}
-/* En pantalla angosta los tres no caben en fila: con flex-wrap el primero se
-   quedaba solo arriba con su borde vertical colgando y los otros dos bajaban.
-   Apilados con separador horizontal se leen de corrido y no queda ningun
-   borde suelto. */
-@media(max-width:620px){
-  .tira{display:block}
-  .tira div{padding:20px 0;margin-right:0;border-right:0;
-    border-bottom:1px solid var(--lin)}
-  .tira div:last-child{border-bottom:0}
-  .tira span{margin-top:5px;max-width:none}
-}
-
-/* ---------- secciones ---------------------------------------------------- */
-/* scroll-margin-top es red de seguridad, no arreglo: medido, el rotulo cae a
-   y=120 con el header en 77px, asi que hoy no queda tapado. Pero eso depende
-   del padding de abajo, y si alguien lo baja el header se sienta encima del
-   destino de cada ancla del menu. Con esto no puede pasar. */
-section{padding:100px 0;scroll-margin-top:96px}
-.sec-t{max-width:740px;margin-bottom:56px}
-/* :not(.rot) NO es cosmetico. `.sec-t p` es (0,1,1) y `.rot` es (0,1,0), asi
-   que sin la exclusion el parrafo le gana al rotulo por especificidad y los
-   rotulos de seccion salian a 18px gris en vez de 12px verde. Medido: 5 de 7
-   estaban rotos. Es la misma clase de fallo que tenia `.logo` contra `.pie a`
-   en el sitio anterior. Lo mismo aplica a `.cta > p` mas abajo. */
-.sec-t > p:not(.rot){color:var(--mut);margin-top:20px;font-size:18px;max-width:60ch}
-
-/* ---------- el antes / despues: la marca hecha contenido -----------------
-   Esta seccion existe porque es literalmente lo que OUTRANK vende, y porque
-   es la unica forma honesta de usar la firma de la marca: no como adorno,
-   sino diciendo lo que dice. ---------------------------------------------- */
-.ad{display:grid;grid-template-columns:1fr;gap:0;
-  border:1px solid var(--lin-f)}
-@media(min-width:800px){ .ad{grid-template-columns:1fr 1fr} }
-.ad-col{padding:clamp(28px,3.4vw,44px)}
+/* antes / despues */
+.ad{display:grid;grid-template-columns:1fr;border-radius:32px;overflow:hidden;box-shadow:inset 0 0 0 1px var(--lin-f)}
+@media(min-width:820px){.ad{grid-template-columns:1fr 1fr}}
+.ad-col{padding:clamp(28px,3.6vw,52px)}
 .ad-antes{background:var(--wash)}
-.ad-desp{background:var(--bg);border-top:var(--barra) solid var(--tx)}
-@media(min-width:800px){
-  .ad-desp{border-top:0;border-left:var(--barra) solid var(--tx)}
-}
-.ad-col h3{margin-bottom:6px}
-.ad-t{font-size:12px;letter-spacing:.22em;text-transform:uppercase;
-  font-weight:600;margin-bottom:16px}
-.ad-antes .ad-t{color:var(--mut)}
-.ad-desp .ad-t{color:var(--ac-tx)}
-.ad-col ul{list-style:none;margin-top:24px;display:flex;flex-direction:column;gap:16px}
-.ad-col li{font-size:16px;padding-left:30px;position:relative;max-width:40ch}
-/* El "antes" va apagado y su vineta es punteada, igual que el arco muerto del
-   logo. El "despues" va en tinta con la vineta solida. La diferencia se lee
-   sin depender del color. */
+.ad-desp{background:var(--claro);border-top:var(--barra) solid var(--tinta)}
+@media(min-width:820px){.ad-desp{border-top:0;border-left:var(--barra) solid var(--tinta)}}
+.ad-t{font:600 12px 'Work Sans';letter-spacing:.24em;text-transform:uppercase;margin-bottom:22px}
+.ad-antes .ad-t{color:var(--mut)} .ad-desp .ad-t{color:var(--ac-tx)}
+.ad ul{list-style:none;display:grid;gap:18px}
+.ad li{padding-left:32px;position:relative;font-size:16.5px;max-width:42ch}
+.ad li::before{content:'';position:absolute;left:0;top:12px;width:18px;height:2px}
 .ad-antes li{color:var(--mut)}
-.ad-antes li::before{content:'';position:absolute;left:0;top:11px;width:18px;
-  height:2px;background:repeating-linear-gradient(90deg,var(--mut) 0 4px,transparent 4px 7px)}
-.ad-desp li{color:var(--tx)}
-.ad-desp li::before{content:'';position:absolute;left:0;top:11px;width:18px;
-  height:2px;background:var(--ac)}
+.ad-antes li::before{background:repeating-linear-gradient(90deg,var(--mut) 0 4px,transparent 4px 7px)}
+.ad-desp li::before{background:var(--ac)}
 
-/* ---------- pasos: es una secuencia de verdad, por eso van numerados ----- */
-.pasos{display:grid;grid-template-columns:1fr;
-  border-top:2px solid var(--tx)}
-.paso{padding:34px 0;border-bottom:1px solid var(--lin);
-  display:grid;grid-template-columns:auto minmax(0,1fr);
-  column-gap:24px;row-gap:10px;align-items:start}
-.paso .n{grid-column:1;grid-row:1;color:var(--ac-tx);font-weight:600;
-  font-size:13px;letter-spacing:.14em;padding-top:6px;min-width:36px;
-  font-variant-numeric:tabular-nums}
-.paso .n::before{content:'0'}
-.paso h3{grid-column:2;grid-row:1}
-.paso p{grid-column:2;grid-row:2;color:var(--mut);font-size:16px;max-width:62ch}
-@media(min-width:900px){
-  .pasos{grid-template-columns:1fr 1fr}
-  .paso{padding:36px 36px 36px 0;border-right:1px solid var(--lin)}
-  .paso:nth-child(2n){padding-left:36px;padding-right:0;border-right:0}
-  /* el tercero cruza a lo ancho: rompe la fila de tres iguales */
-  .paso:nth-child(3){grid-column:1 / -1;border-right:0;padding-right:0;border-bottom:0}
-}
+/* pasos: secuencia real */
+.pasos{display:grid;grid-template-columns:1fr;gap:16px;counter-reset:p}
+@media(min-width:900px){.pasos{grid-template-columns:repeat(3,1fr);gap:20px}}
+.paso{padding:8px;border-radius:32px;background:rgba(22,33,31,.05);box-shadow:inset 0 0 0 1px var(--lin)}
+.paso-in{height:100%;border-radius:26px;background:var(--claro);padding:32px 30px 36px;box-shadow:inset 0 1px 1px rgba(255,255,255,.6)}
+.paso-in .n{font:700 64px/1 var(--disp);letter-spacing:-.05em;color:var(--ac-tx);opacity:.9}
+.paso-in h3{margin:26px 0 12px}
+.paso-in p{color:var(--mut);font-size:16px}
+@media(min-width:900px){.paso:nth-child(2){transform:translateY(40px)}.paso:nth-child(3){transform:translateY(80px)}.pasos{padding-bottom:80px}}
 
-/* ---------- servicios: rejilla asimetrica, no tres columnas iguales ------ */
-.serv{display:grid;grid-template-columns:1fr;gap:1px;
-  background:var(--lin-f);border:1px solid var(--lin-f)}
-@media(min-width:840px){ .serv{grid-template-columns:repeat(5,1fr)} }
-.card{background:var(--bg);padding:36px 32px;transition:background-color .25s ease}
-.card:hover{background:var(--wash)}
-@media(min-width:840px){
-  .card:nth-child(1){grid-column:span 3}
-  .card:nth-child(2){grid-column:span 2}
-  .card:nth-child(3){grid-column:span 5}
-  .card:nth-child(3) ul{grid-template-columns:1fr 1fr;column-gap:36px}
-}
-.card h3{margin-bottom:13px}
-.card > p{color:var(--mut);font-size:16px;margin-bottom:22px;max-width:54ch}
-.card ul{list-style:none;display:grid;grid-template-columns:1fr;gap:11px}
-.card li{font-size:15px;color:var(--mut);padding-left:27px;position:relative;
-  break-inside:avoid}
-.card li::before{content:'';position:absolute;left:0;top:10px;width:14px;height:2px;
-  background:var(--ac)}
+/* servicios: bento */
+.bento{display:grid;grid-template-columns:1fr;gap:16px}
+@media(min-width:900px){.bento{grid-template-columns:repeat(12,1fr)}.b1{grid-column:span 7}.b2{grid-column:span 5}.b3{grid-column:span 12}}
+.b{border-radius:32px;padding:clamp(28px,3.4vw,48px)}
+.b1{background:var(--noche);color:var(--hueso)}
+.b2{background:var(--claro)}
+.b3{background:var(--wash)}
+.b h3{font-size:clamp(28px,2.8vw,38px);letter-spacing:-.03em;margin-bottom:14px}
+.b > p{color:var(--mut);max-width:50ch;margin-bottom:26px}
+.b ul{list-style:none;display:grid;gap:12px}
+@media(min-width:900px){.b3 ul{grid-template-columns:1fr 1fr;column-gap:40px}}
+.b li{padding-left:28px;position:relative;font-size:15.5px;color:var(--tinta)}
+.b li::before{content:'';position:absolute;left:0;top:11px;width:14px;height:2px;background:var(--ac)}
+.b.b1 > p,.b.b1 li{color:var(--mut-n)}
+.b.b1 li::before{background:var(--ac-n)}
+.ind{display:flex;flex-wrap:wrap;gap:10px;margin-top:40px}
+.ind span{padding:10px 18px;border-radius:999px;font-size:14.5px;color:var(--tinta);box-shadow:inset 0 0 0 1px var(--lin-f)}
 
-/* ---------- industrias: renglones de un indice, no burbujas -------------- */
-.ind{display:flex;flex-wrap:wrap;gap:0}
-.ind span{padding:10px 0;margin-right:28px;font-size:15px;color:var(--mut);
-  border-bottom:1px solid var(--lin)}
+/* precios */
+.pre{display:grid;grid-template-columns:1fr;gap:16px;align-items:stretch}
+@media(min-width:900px){.pre{grid-template-columns:1fr 1.15fr 1fr}}
+.p{border-radius:32px;padding:36px 32px;display:flex;flex-direction:column;background:var(--claro);box-shadow:inset 0 0 0 1px var(--lin)}
+.p.dest{background:var(--noche);color:var(--hueso);box-shadow:0 40px 70px -40px rgba(17,26,24,.6)}
+.p .t{font:600 12px 'Work Sans';letter-spacing:.2em;text-transform:uppercase;color:var(--mut);min-height:28px;display:flex;align-items:center;gap:10px}
+.p.dest .t{color:var(--mut-n)}
+.p .tag{background:var(--ac-n);color:var(--noche);border-radius:999px;padding:5px 10px;font-size:10px;letter-spacing:.16em}
+.p .v{font:700 clamp(40px,3.8vw,54px)/1 var(--disp);letter-spacing:-.045em;margin:18px 0 8px;font-variant-numeric:tabular-nums}
+.p.dest .v{color:var(--ac-n)}
+.p .v small{font:500 15px 'Work Sans';color:var(--mut);letter-spacing:0}
+.p .d{font-size:15px;color:var(--mut);min-height:3.3em;margin-bottom:24px}
+.p.dest .d,.p.dest li{color:var(--mut-n)}
+.p ul{list-style:none;display:grid;gap:12px;margin-bottom:32px;flex:1;align-content:start}
+.p li{font-size:15px;color:var(--mut);padding-left:26px;position:relative}
+.p li::before{content:'';position:absolute;left:0;top:10px;width:14px;height:2px;background:var(--ac)}
+.p.dest li::before{background:var(--ac-n)}
+.p .btn{margin-top:auto;justify-content:space-between}
+.extra{margin-top:24px;font-size:15px;color:var(--mut)}
 
-/* ---------- por que ------------------------------------------------------ */
-.porq{background:var(--wash);padding:clamp(32px,5vw,64px);
-  border-left:var(--barra) solid var(--tx);position:relative}
-.porq-g{display:grid;grid-template-columns:1fr;gap:34px;margin-top:42px}
-@media(min-width:780px){ .porq-g{grid-template-columns:1fr 1fr} }
-.porq-g h3{margin-bottom:12px;font-size:19px}
-/* Sobre wash el secundario cae a 4.61:1. Pasa AA, pero va apretado, asi que
-   aqui el cuerpo sube a tinta y solo lo verdaderamente secundario queda mut. */
-.porq-g p{color:var(--tx);font-size:16px;max-width:50ch;opacity:.86}
+/* por que */
+.porq{display:grid;grid-template-columns:1fr;gap:40px}
+@media(min-width:900px){.porq{grid-template-columns:.8fr 1.2fr;gap:64px}}
+.porq-g{display:grid;grid-template-columns:1fr;gap:0;border-top:2px solid var(--tinta)}
+@media(min-width:640px){.porq-g{grid-template-columns:1fr 1fr}}
+.porq-g div{padding:28px 24px 28px 0;border-bottom:1px solid var(--lin)}
+.porq-g h3{font-size:20px;margin-bottom:10px}
+.porq-g p{color:var(--mut);font-size:15.5px;max-width:42ch}
 
-/* ---------- precios: el del medio pesa mas, no mide mas ------------------ */
-.pre{display:grid;grid-template-columns:1fr;gap:1px;
-  background:var(--lin-f);border:1px solid var(--lin-f)}
-@media(min-width:840px){ .pre{grid-template-columns:1fr 1.14fr 1fr;align-items:stretch} }
-.p{background:var(--bg);padding:38px 32px;display:flex;flex-direction:column}
-.p.dest{background:var(--wash)}
-/* line-height:1 a proposito: hace la altura del distintivo predecible
-   (tamano de letra + relleno vertical), que es lo que reserva el espaciador
-   de abajo. Sin esto la altura depende del interlineado heredado. */
-.p .tag{display:inline-flex;align-self:flex-start;
-  background:var(--tx);color:var(--bg);border-radius:3px;
-  font-size:10.5px;line-height:1;font-weight:600;letter-spacing:.16em;
-  padding:8px 11px;margin-bottom:18px}
-/* El distintivo empujaba SOLO la columna del medio 47px hacia abajo, asi que
-   los tres precios quedaban a alturas distintas y la fila se veia rota.
-   Medido en el DOM: rotulo a 38 / 85 / 38. Las otras dos reservan la misma
-   altura y las tres arrancan parejas. */
-.p:not(.dest)::before{content:'';display:block;
-  height:calc(10.5px + 16px);margin-bottom:18px}
-/* Es un h3 por jerarquia, pero se lee como rotulo: hay que apagarle el peso y
-   el interlineado apretado que traen los h3. */
-.p .t{font-size:12px;font-weight:600;line-height:1.4;letter-spacing:.18em;
-  text-transform:uppercase;color:var(--mut);margin-bottom:14px}
-.p .v{font-size:clamp(36px,3.6vw,44px);font-weight:600;letter-spacing:-.045em;
-  margin-bottom:7px;font-variant-numeric:tabular-nums;line-height:1;color:var(--tx)}
-.p.dest .v{color:var(--ac-tx)}
-.p .v small{font-size:15px;font-weight:500;color:var(--mut);letter-spacing:0}
-/* min-height de dos renglones: la mensualidad lleva descripcion de dos lineas
-   y las otras de una, asi que sin esto las tres listas de beneficios
-   arrancaban a alturas distintas (medido: 171 / 218 / 196). */
-.p .d{font-size:15px;color:var(--mut);margin-bottom:26px;min-height:3.32em}
-.p ul{list-style:none;display:flex;flex-direction:column;gap:12px;margin-bottom:30px;flex:1}
-.p li{font-size:15px;color:var(--mut);padding-left:27px;position:relative}
-.p.dest li{color:var(--tx);opacity:.88}
-.p li::before{content:'';position:absolute;left:0;top:10px;width:14px;height:2px;
-  background:var(--ac)}
-/* Los botones se pegan al fondo de su columna: con listas de largo distinto
-   quedarian a alturas distintas y la fila se ve rota. */
-.p .btn{margin-top:auto}
+/* contacto: cierra en noche, igual que abre */
+.cta{padding:clamp(96px,12vw,150px) 0}
+.cta-g{display:grid;grid-template-columns:1fr;gap:56px}
+@media(min-width:960px){.cta-g{grid-template-columns:1fr 1fr;gap:72px;align-items:start}}
+.cta h2{font-size:clamp(44px,6vw,88px);letter-spacing:-.045em;line-height:.96;margin-top:22px}
+.cta h2 span{color:var(--ac-n)}
+.cta .sub{color:var(--mut-n);font-size:19px;max-width:44ch;margin:28px 0 36px}
+.otros{display:flex;flex-wrap:wrap;gap:12px}
+.form-m{padding:8px;border-radius:36px;background:rgba(228,233,231,.05);box-shadow:inset 0 0 0 1px var(--lin-n)}
+.form{border-radius:30px;background:var(--noche-2);padding:clamp(26px,3vw,40px);display:grid;gap:12px;box-shadow:inset 0 1px 1px rgba(255,255,255,.06)}
+.form h3{font-size:24px;margin-bottom:6px}
+.form label{font:600 11.5px 'Work Sans';letter-spacing:.16em;text-transform:uppercase;color:var(--mut-n);margin-top:6px}
+.form label span{font-weight:400;letter-spacing:0;text-transform:none}
+.form input{width:100%;min-height:54px;padding:14px 18px;border-radius:16px;background:var(--noche);border:1.5px solid var(--lin-n);color:var(--hueso);font:16px 'Work Sans';transition:border-color .3s,box-shadow .3s}
+.form input::placeholder{color:var(--mut-n);opacity:1}
+.form input:focus{outline:0;border-color:var(--ac-n);box-shadow:0 0 0 4px rgba(69,187,171,.2)}
+.form .btn{margin-top:16px;justify-content:space-between;width:100%}
 
-/* ---------- contacto ----------------------------------------------------- */
-.cta{background:var(--wash);padding:clamp(34px,5vw,68px);text-align:center;
-  border-top:var(--barra) solid var(--tx)}
-.cta > p:not(.rot){color:var(--tx);opacity:.86;max-width:50ch;margin:20px auto 36px;font-size:18px}
-.form{display:flex;flex-direction:column;gap:14px;max-width:440px;margin:0 auto;text-align:left}
-.form label{font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;
-  color:var(--mut);font-weight:600}
-.form input{width:100%;min-height:54px;padding:15px 17px;border-radius:3px;
-  background:var(--bg);border:1.5px solid var(--lin-f);color:var(--tx);
-  font-size:16px;font-family:inherit;transition:border-color .2s,box-shadow .2s}
-/* Sin opacity: con .72 el color efectivo era #727876 y daba 3.07:1 sobre la
-   niebla, bajo AA. El placeholder aqui lleva informacion (el formato del
-   telefono), asi que tiene que leerse. Solido queda en 5.37:1, y se distingue
-   del texto escrito porque ese va en tinta a 11.25:1. */
-.form input::placeholder{color:var(--mut);opacity:1}
-.form input:focus{outline:0;border-color:var(--ac-tx);
-  box-shadow:0 0 0 3px rgba(0,84,76,.20)}
-.form .btn{width:100%;margin-top:12px}
-.o{display:flex;align-items:center;gap:16px;margin:30px auto;max-width:440px;
-  color:var(--mut);font-size:12px;letter-spacing:.12em;text-transform:uppercase}
-.o::before,.o::after{content:'';flex:1;height:1px;background:var(--lin-f)}
+/* pie */
+footer{background:var(--noche);color:var(--mut-n);border-top:1px solid var(--lin-n);padding:56px 0 40px}
+.pie{display:flex;flex-wrap:wrap;justify-content:space-between;gap:32px}
+.pie a{color:var(--mut-n);text-decoration:none;display:inline-flex;align-items:center;min-height:44px;transition:color .3s}
+.pie a:hover{color:var(--hueso)}
+.pie .marca{color:var(--hueso)}
+.pie-c{display:flex;flex-direction:column;font-size:15px}
+.pie-c .tit{color:var(--hueso);font-weight:600;margin-bottom:4px}
+.pie-b{margin-top:40px;padding-top:24px;border-top:1px solid var(--lin-n);font-size:13px}
 
-/* ---------- pie ---------------------------------------------------------- */
-footer{border-top:2px solid var(--tx);padding:54px 0 38px;margin-top:28px}
-.pie{display:flex;justify-content:space-between;gap:34px;flex-wrap:wrap;align-items:flex-start}
-.pie p{color:var(--mut);font-size:15px}
-.pie a{color:var(--mut);font-size:15px;text-decoration:none;
-  display:inline-flex;align-items:center;min-height:44px;
-  border-bottom:1px solid transparent;transition:color .2s,border-color .2s}
-.pie a:hover{color:var(--tx);border-bottom-color:var(--ac)}
-.pie-c{display:flex;flex-direction:column;gap:2px}
-.pie-c .tit{color:var(--tx);font-weight:600}
-.pie-b{margin-top:38px;padding-top:28px;border-top:1px solid var(--lin);
-  color:var(--mut);font-size:12.5px;letter-spacing:.06em}
-
-/* ---------- movimiento: solo si la persona lo permite -------------------- */
+/* entrada al hacer scroll: visible por defecto, oculto solo con .js y con red de seguridad */
+.js .rev{opacity:0;transform:translateY(40px);filter:blur(6px);transition:opacity .9s var(--spring),transform .9s var(--spring),filter .9s var(--spring)}
+.js .rev.ok{opacity:1;transform:none;filter:none}
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
-  *,*::before,*::after{transition-duration:.01ms !important;animation-duration:.01ms !important}
+  .js .rev{opacity:1;transform:none;filter:none;transition:none}
+  *,*::before,*::after{transition-duration:.01ms!important;animation-duration:.01ms!important}
 }
 </style>
 </head>
 <body>
-
 <a href="#top" class="saltar">Saltar al contenido</a>
 
-<header>
-  <div class="env nav">
+<div class="nav-w">
+  <header class="nav">
     <a href="#top" class="marca" aria-label="OUTRANK, inicio">
-      <svg width="34" height="34" viewBox="0 0 100 100" aria-hidden="true" focusable="false">
-        <path d="M39.84 9.25 A42 42 0 0 0 39.84 90.75" fill="none" stroke="#4C5351"
-              stroke-width="10" stroke-dasharray="11 9.08" stroke-linecap="butt"/>
-        <path d="M50 8 A42 42 0 0 1 50 92 Z" fill="#00857A"/>
-        <rect x="46.6" y="8" width="6.8" height="84" fill="#16211F"/>
+      <svg width="30" height="30" viewBox="0 0 100 100" aria-hidden="true" focusable="false">
+        <path d="M39.84 9.25 A42 42 0 0 0 39.84 90.75" fill="none" stroke="#9BA7A4" stroke-width="10" stroke-dasharray="11 9.08"/>
+        <path d="M50 8 A42 42 0 0 1 50 92 Z" fill="#45BBAB"/>
+        <rect x="46.6" y="8" width="6.8" height="84" fill="#E4E9E7"/>
       </svg>
       <span class="wm">OUTRANK<i>PR</i></span>
     </a>
     <nav class="nav-l" aria-label="Principal">
-      <a href="#como">Cómo funciona</a>
+      <a href="#trabajos">Trabajos</a>
       <a href="#servicios">Servicios</a>
       <a href="#precios">Precios</a>
       <a href="#contacto">Contacto</a>
     </nav>
-    <a href="#contacto" class="btn btn-p" style="min-height:46px;padding:11px 22px;font-size:15px">Auditoría gratis</a>
-  </div>
-</header>
+    <a href="#contacto" class="btn btn-p">Empezar <span class="ico" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></a>
+  </header>
+</div>
 
-<!-- tabindex="-1" hace que el salto de arriba de verdad mueva el foco aqui.
-     Sin el, en varios navegadores el foco se queda en el enlace y el siguiente
-     Tab devuelve a la navegacion, que es justo lo que el enlace evita. -->
 <main id="top" tabindex="-1">
 
-<section class="hero dividido">
-  <div class="corte" aria-hidden="true"></div>
+<section class="hero noche">
   <div class="env">
     <div class="hero-g">
-      <div class="hero-izq">
-        <p class="rot">Mercadeo digital · Puerto Rico</p>
-        <h1>Inspección de tu negocio. <span class="verde">Gratis.</span></h1>
-        <p class="sub">Analizamos la presencia digital de tu negocio y te entregamos un informe con
-          exactamente qué está fallando. Sin compromiso y sin reunión.</p>
+      <div>
+        <p class="ceja">Páginas web y Google · Puerto Rico</p>
+        <h1>El mismo negocio. <span class="l2">Encontrable.</span></h1>
+        <p class="sub">Si tu negocio vive en Instagram, te hacemos <b>tu propia página</b>, con tu dominio, tus servicios y tu WhatsApp a un toque, y la dejamos lista para Google. Si ya tienes una, te decimos <b>gratis</b> qué está fallando.</p>
         <div class="hero-b">
-          <a href="#contacto" class="btn btn-p">Pide tu auditoría gratis</a>
-          <a href="#como" class="btn btn-s">Ver cómo funciona</a>
+          <a href="https://wa.me/17874546513?text=Hola%2C%20vi%20la%20p%C3%A1gina%20de%20OUTRANK%20y%20quiero%20mi%20p%C3%A1gina" class="btn btn-p">Quiero mi página <span class="ico" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></a>
+          <a href="#contacto" class="btn btn-s">Auditoría gratis</a>
         </div>
-        <p class="nota">No hay que pagar nada ni dar tarjeta.</p>
+        <p class="nota">Páginas desde $650. La auditoría no cuesta nada.</p>
       </div>
 
-      <div class="hero-der">
-        <aside class="muestra" aria-label="Ejemplo de cómo se ve un informe">
-          <p class="muestra-t"><span>Así se ve el informe</span> <b>EJEMPLO</b></p>
-          <div class="muestra-n"><b>67</b><span>de 100</span></div>
-          <ul>
-            <li class="mal">No hay botón de WhatsApp en la página</li>
-            <li class="mal">Tarda 9.4 segundos en abrir en celular</li>
-            <li class="mal">La ficha de Google no tiene el horario</li>
-            <li class="bien">El teléfono sí se puede pulsar</li>
-          </ul>
-          <p class="muestra-pie">Los datos de arriba son simulados, para enseñar el formato.
-            El tuyo sale con las medidas de tu negocio y sus capturas.</p>
-        </aside>
+      <div class="escena" id="escena">
+        <div class="marco">
+          <div class="telefono">
+            <div class="pantalla" style="--pos:50%">
+              <div class="capa antes" aria-hidden="true">
+                <div class="ig-top">
+                  <div class="ig-av"></div>
+                  <div class="ig-n"><b>tu_negocio</b><div class="ig-st"><span>212 posts</span><span>1.4k seg.</span></div></div>
+                </div>
+                <p class="ig-bio">Citas por DM 📩<br>Precios por mensaje<br><s>link en bio</s></p>
+                <div class="ig-grid"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+                <div class="goo"><small>Google · "uñas en Bayamón"</small><b>tu_negocio</b><span>Sin página web · Sin horario</span></div>
+              </div>
+              <div class="capa despues">
+                <img src="trabajos/bl-1.webp" width="780" height="1688" alt="Página de BellaLab, una nail tech de Bayamón, abierta en un celular">
+              </div>
+              <span class="rot-e a">ANTES</span><span class="rot-e d">DESPUÉS</span>
+              <input class="rango" type="range" min="0" max="100" value="50" aria-label="Comparar antes y después: mueve para ver el cambio" aria-valuetext="Mitad antes, mitad después">
+              <div class="barra-c"><span class="tirador" aria-hidden="true"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 5 2 10l5 5M13 5l5 5-5 5"/></svg></span></div>
+            </div>
+          </div>
+        </div>
+        <p class="pie-e">Mueve la barra · Caso real: BellaLab</p>
       </div>
     </div>
 
-    <div class="tira">
-      <div><b>21</b><span>puntos que revisamos</span></div>
-      <div><b>2</b><span>pantallas: celular y computadora</span></div>
-      <div><b>$0</b><span>lo que cuesta</span></div>
+    <div class="cinta">
+      <div><b>$0</b><span>la auditoría de tu presencia</span></div>
+      <div><b>21</b><span>chequeos medidos en tu página</span></div>
+      <div><b>1 toque</b><span>para que te escriban por WhatsApp</span></div>
+      <div><b>Tuyo</b><span>el dominio va a tu nombre</span></div>
     </div>
   </div>
 </section>
 
-<section id="como">
+<section id="trabajos" class="sec claro">
   <div class="env">
-    <div class="sec-t">
-      <p class="rot">Cómo funciona</p>
-      <h2>Primero el diagnóstico. Después hablamos.</h2>
-      <p>La mayoría de las agencias te venden una reunión. Nosotros te damos el diagnóstico
-        completo primero, gratis, y tú decides si quieres que lo arreglemos.</p>
+    <div class="sec-t rev">
+      <p class="ceja">Trabajos reales</p>
+      <h2>Esto no es una plantilla. Es un negocio de aquí.</h2>
+      <p>Cada página sale del mundo de su dueño: sus fotos, sus precios, su forma de hablar. Así se ve una ya publicada.</p>
     </div>
-    <div class="pasos">
-      <div class="paso">
-        <div class="n">1</div>
-        <h3>Nos das tu página</h3>
-        <p>Solo el enlace de tu negocio. Nada más. Si no tienes página, también te sirve: te
-          decimos cómo se ve tu negocio hoy en internet y por dónde se empieza.</p>
+
+    <article class="caso rev">
+      <div class="caso-in">
+        <div class="caso-txt">
+          <p class="ceja">Caso · 2026</p>
+          <h3>BellaLab</h3>
+          <p class="tipo">Nail tech en Bayamón</p>
+          <dl class="caso-dl">
+            <div><dt>Antes</dt><dd>Solo Instagram y Booksy</dd></div>
+            <div><dt>Dominio</dt><dd>bellalabnails.com, a nombre de ella</dd></div>
+            <div><dt>Lo que hace</dt><dd>Servicios con precio, su trabajo, reserva directo a Booksy y WhatsApp</dd></div>
+            <div><dt>Al compartir</dt><dd>Sale con su foto y su nombre</dd></div>
+          </dl>
+          <a href="https://bellalabnails.com/" class="btn btn-t" target="_blank" rel="noopener">Verla en vivo <span class="ico" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></a>
+        </div>
+        <div class="fila-tel" aria-label="Capturas de la página de BellaLab en celular">
+          <div class="mini"><img src="trabajos/bl-1.webp" width="780" height="1688" loading="lazy" alt="Portada de BellaLab con foto de uñas y botón de reservar"></div>
+          <div class="mini"><img src="trabajos/bl-2.webp" width="780" height="1688" loading="lazy" alt="Servicios de BellaLab con fotos y precios desde"></div>
+          <div class="mini"><img src="trabajos/bl-3.webp" width="780" height="1688" loading="lazy" alt="Galería del trabajo de BellaLab"></div>
+        </div>
       </div>
-      <div class="paso">
-        <div class="n">2</div>
-        <h3>La medimos de verdad</h3>
-        <p>La abrimos en celular y en computadora y corremos 21 chequeos: si te pueden
-          llamar, si Google te encuentra, si carga rápido, cómo se ve al compartirla.</p>
+    </article>
+
+    <div class="vacante rev">
+      <div>
+        <h3>El próximo puede ser tu negocio.</h3>
+        <p>Barbería, taller, repostería, lo que sea. Si hoy te encuentran solo por Instagram, empezamos por ahí.</p>
       </div>
-      <div class="paso">
-        <div class="n">3</div>
-        <h3>Recibes el informe</h3>
-        <p>Con nota, capturas reales de tu página, la comparación con los de tu pueblo y
-          las tres cosas que hay que arreglar primero. Si nos contestas, te pasamos el
-          informe completo con el arreglo de cada una.</p>
-      </div>
+      <a href="#contacto" class="btn btn-t">Hablemos <span class="ico" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></a>
     </div>
   </div>
 </section>
 
-<section>
+<section class="sec claro" style="padding-top:0">
   <div class="env">
-    <div class="sec-t">
-      <p class="rot">Lo que cambia</p>
-      <h2>Lo que solemos encontrar</h2>
-      <p>Estas son las que más vemos al revisar un negocio, y cómo quedan después.
-        Ninguna es rara y ninguna es culpa tuya.</p>
+    <div class="sec-t rev">
+      <p class="ceja">Lo que cambia</p>
+      <h2>Antes y después, sin cuentos.</h2>
+      <p>Lo que más encontramos al revisar un negocio, y cómo queda. Ninguna es rara y ninguna es culpa tuya.</p>
     </div>
-    <div class="ad">
+    <div class="ad rev">
       <div class="ad-col ad-antes">
         <p class="ad-t">Antes</p>
-        <h3>Como está hoy</h3>
         <ul>
-          <li>Te buscan del celular y la página tarda en abrir</li>
+          <li>Para saber el precio hay que escribirte y esperar</li>
+          <li>Te buscan en Google y sale tu Instagram, o nada</li>
           <li>Para escribirte hay que copiar el número a mano</li>
-          <li>Tu ficha de Google la llenó Google, no tú</li>
           <li>Compartes el enlace por WhatsApp y sale pelado, sin imagen</li>
-          <li>El horario está en la página pero no donde Google lo lee</li>
+          <li>Tu ficha de Google la llenó Google, no tú</li>
         </ul>
       </div>
       <div class="ad-col ad-desp">
         <p class="ad-t">Después</p>
-        <h3>Como queda</h3>
         <ul>
-          <li>Construida para abrir rápido en datos móviles</li>
+          <li>Tus servicios y tus precios a la vista, desde el celular</li>
+          <li>Tu página propia, con tu nombre, lista para que Google la lea</li>
           <li>WhatsApp y llamada de un toque, arriba y abajo</li>
+          <li>El enlace sale con tu foto y tu nombre</li>
           <li>Tu ficha con tus horas, tus fotos y tu categoría correcta</li>
-          <li>El enlace sale con tu imagen y tu nombre</li>
-          <li>El horario marcado para que Google lo entienda</li>
         </ul>
       </div>
     </div>
   </div>
 </section>
 
-<section id="servicios">
+<section id="como" class="sec claro" style="padding-top:0">
   <div class="env">
-    <div class="sec-t">
-      <p class="rot">Servicios</p>
-      <h2>Lo que hacemos</h2>
-      <p>Todo está pensado para negocios pequeños de Puerto Rico. Nada de paquetes de
-        corporación que no vas a usar.</p>
+    <div class="sec-t rev">
+      <p class="ceja">Cómo funciona</p>
+      <h2>Primero te enseñamos. Después hablamos de chavos.</h2>
     </div>
-    <div class="serv">
-      <div class="card">
-        <h3>Páginas web</h3>
-        <p>Rápidas, hechas para celular primero, y montadas para que escribirte o llamarte
-          sea de un toque.</p>
-        <ul>
-          <li>Botón de WhatsApp y de llamada</li>
-          <li>Construida para abrir rápido en datos móviles</li>
-          <li>Se ajusta al tamaño de pantalla del teléfono</li>
-          <li>Lista para que Google la lea</li>
-        </ul>
+    <div class="pasos">
+      <div class="paso rev"><div class="paso-in"><div class="n">01</div><h3>Nos escribes</h3><p>Nos das el Instagram o la página de tu negocio. Si no tienes nada, también sirve: empezamos de cero.</p></div></div>
+      <div class="paso rev"><div class="paso-in"><div class="n">02</div><h3>Lo medimos</h3><p>Abrimos tu negocio en celular y computadora y corremos 21 chequeos: si te pueden llamar, si Google te encuentra, cómo se ve al compartirlo.</p></div></div>
+      <div class="paso rev"><div class="paso-in"><div class="n">03</div><h3>Te lo montamos</h3><p>Si te convence, hacemos tu página con tus fotos y tus precios, la publicamos en tu dominio y la dejamos lista para Google.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="servicios" class="sec claro" style="padding-top:0">
+  <div class="env">
+    <div class="sec-t rev">
+      <p class="ceja">Servicios</p>
+      <h2>Lo que hacemos</h2>
+      <p>Pensado para negocios pequeños de Puerto Rico. Nada de paquetes de corporación que no vas a usar.</p>
+    </div>
+    <div class="bento">
+      <div class="b b1 rev">
+        <h3>Tu página web</h3>
+        <p>Hecha para celular primero, con tu dominio y montada para que escribirte o llamarte sea de un toque.</p>
+        <ul><li>Tus servicios y precios a la vista</li><li>WhatsApp y llamada de un toque</li><li>Construida para abrir rápido con datos móviles</li><li>Sale con tu foto al compartirla</li></ul>
       </div>
-      <div class="card">
+      <div class="b b2 rev">
         <h3>Que Google te encuentre</h3>
         <p>De nada sirve una página bonita que nadie ve cuando buscan tu servicio en tu pueblo.</p>
-        <ul>
-          <li>Perfil de Google Business</li>
-          <li>Ficha de negocio local</li>
-          <li>Reseñas: cómo pedirlas y manejarlas</li>
-          <li>Tu ficha preparada para las búsquedas de tu área</li>
-        </ul>
+        <ul><li>Perfil de Google Business</li><li>Reseñas: cómo pedirlas</li><li>Listo para búsquedas de tu área</li></ul>
       </div>
-      <div class="card">
+      <div class="b b3 rev">
         <h3>Automatización</h3>
         <p>Que tu negocio conteste a las 11 de la noche sin que tú tengas que estar despierto.</p>
-        <ul>
-          <li>Respuesta automática de WhatsApp</li>
-          <li>Seguimiento a quien preguntó y no volvió</li>
-          <li>Recordatorios de cita</li>
-          <li>Contenido preparado por adelantado</li>
-        </ul>
+        <ul><li>Respuesta automática de WhatsApp</li><li>Seguimiento a quien preguntó y no volvió</li><li>Recordatorios de cita</li><li>Contenido preparado por adelantado</li></ul>
       </div>
     </div>
-
-    <div style="margin-top:48px">
-      <p class="apagado" style="margin-bottom:18px;font-size:16px">Trabajamos con:</p>
-      <div class="ind">
-        <span>Barberías y salones</span><span>Restaurantes</span><span>Gimnasios</span>
-        <span>Talleres</span><span>Tiendas</span><span>Servicios a domicilio</span>
-        <span>Contratistas</span><span>Clínicas y consultorios</span><span>Repostería</span>
-      </div>
+    <div class="ind rev" aria-label="Tipos de negocio">
+      <span>Salones y uñas</span><span>Barberías</span><span>Vendedores de autos</span><span>Talleres</span><span>Restaurantes</span><span>Repostería</span><span>Gimnasios</span><span>Servicios a domicilio</span><span>Contratistas</span>
     </div>
   </div>
 </section>
 
-<section>
+<section id="precios" class="sec claro" style="padding-top:0">
   <div class="env">
-    <div class="porq">
-      <p class="rot">Por qué nosotros</p>
-      <h2>Te decimos qué está roto antes de cobrarte nada.</h2>
-      <div class="porq-g">
-        <div>
-          <h3>Herramientas propias</h3>
-          <p>El informe que recibes no lo escribe una persona apurada: lo genera una herramienta
-            que construimos nosotros y que mide tu página punto por punto.</p>
-        </div>
-        <div>
-          <h3>Números, no opiniones</h3>
-          <p>Cada cosa que te señalamos salió de una medición. Si algo no se pudo medir, te lo
-            decimos y no cuenta. No inventamos hallazgos para venderte.</p>
-        </div>
-        <div>
-          <h3>Precios a la vista</h3>
-          <p>Los precios están publicados ahí abajo. No hay que pedir cotización ni sentarse
-            con nadie para saber cuánto cuesta.</p>
-        </div>
-        <div>
-          <h3>De aquí</h3>
-          <p>Somos de Puerto Rico y le vendemos a negocios de Puerto Rico. Por eso montamos
-            todo alrededor de WhatsApp y del celular.</p>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="precios">
-  <div class="env">
-    <div class="sec-t">
-      <p class="rot">Precios</p>
-      <h2>Precios claros, sin misterio</h2>
-      <p>Sabes de dónde parte antes de hablar con nadie. Si tu negocio necesita más,
-        te decimos exactamente cuánto suma y por qué.</p>
+    <div class="sec-t rev">
+      <p class="ceja">Precios</p>
+      <h2>Precios a la vista.</h2>
+      <p>Sabes de dónde parte antes de hablar con nadie. Si tu negocio necesita más, te decimos cuánto suma y por qué.</p>
     </div>
     <div class="pre">
-      <div class="p">
+      <div class="p rev">
         <h3 class="t">Para empezar</h3>
         <div class="v">$0</div>
-        <div class="d">Auditoría completa</div>
-        <ul>
-          <li>21 chequeos sobre tu página</li>
-          <li>Capturas en celular y computadora</li>
-          <li>Las 3 prioridades explicadas</li>
-          <li>Tuyo, sin compromiso</li>
-        </ul>
+        <div class="d">Auditoría completa de tu presencia</div>
+        <ul><li>21 chequeos medidos</li><li>Capturas en celular y computadora</li><li>Las 3 prioridades explicadas</li><li>Tuya, sin compromiso</li></ul>
         <a href="#contacto" class="btn btn-s" aria-label="Pedir la auditoría gratis">Pedirla</a>
       </div>
-      <div class="p dest">
-        <span class="tag">RECOMENDADO</span>
-        <h3 class="t">Página web</h3>
+      <div class="p dest rev">
+        <h3 class="t">Página web <span class="tag">RECOMENDADO</span></h3>
         <div class="v">Desde $650</div>
         <div class="d">Pago único, según el tamaño</div>
-        <ul>
-          <li>Diseño hecho para tu negocio</li>
-          <li>WhatsApp y llamada de un toque</li>
-          <li>Tu ficha de Google al día</li>
-          <li>Sistema de reseñas con tarjeta</li>
-          <li>Tu WhatsApp montado para que conteste solo</li>
-          <li>Dominio y hospedaje configurados (el dominio va a tu nombre y cuesta
-            unos $12 al año, que le pagas tú al registrador)</li>
-        </ul>
-        <a href="#contacto" class="btn btn-p" aria-label="Empezar con la página web desde $650">Empezar</a>
+        <ul><li>Diseño hecho para tu negocio</li><li>Tus servicios, fotos y precios</li><li>WhatsApp y llamada de un toque</li><li>Tu ficha de Google al día</li><li>Dominio y hospedaje configurados (el dominio va a tu nombre, unos $12 al año que pagas tú)</li></ul>
+        <a href="#contacto" class="btn btn-p" aria-label="Empezar con la página web desde $650">Empezar <span class="ico" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></a>
       </div>
-      <div class="p">
+      <div class="p rev">
         <h3 class="t">Mensualidad</h3>
         <div class="v">Desde $85<small>/mes</small></div>
         <div class="d">Para que no se quede parada. Según lo que incluya.</div>
-        <ul>
-          <li>Cambios y mantenimiento</li>
-          <li>Contenido y publicaciones</li>
-          <li>Google Business al día</li>
-          <li>Automatizaciones andando</li>
-          <li>Informe mensual</li>
-        </ul>
+        <ul><li>Cambios y mantenimiento</li><li>Contenido y publicaciones</li><li>Google Business al día</li><li>Automatizaciones andando</li><li>Informe mensual</li></ul>
         <a href="#contacto" class="btn btn-s" aria-label="Hablar del plan mensual desde $85 al mes">Hablemos</a>
       </div>
     </div>
-    <p class="apagado" style="font-size:15px;margin-top:26px">
-      Manejo de anuncios pagados: 15% de lo que inviertas, desde $300 al mes.</p>
+    <p class="extra">Manejo de anuncios pagados: 15% de lo que inviertas, desde $300 al mes.</p>
   </div>
 </section>
 
-<section id="contacto">
-  <div class="env">
-    <div class="cta">
-      <p class="rot centro">Empieza aquí</p>
-      <h2>Vamos a ver qué está fallando en tu negocio</h2>
-      <p>Déjanos el enlace de tu página y te escribimos por WhatsApp.
-        Gratis y sin compromiso.</p>
+<section class="sec claro" style="padding-top:0">
+  <div class="env porq">
+    <div class="sec-t rev" style="margin-bottom:0">
+      <p class="ceja">Por qué nosotros</p>
+      <h2>Te decimos qué está roto antes de cobrarte nada.</h2>
+    </div>
+    <div class="porq-g rev">
+      <div><h3>Herramientas propias</h3><p>El informe lo genera una herramienta que construimos nosotros y que mide tu negocio punto por punto.</p></div>
+      <div><h3>Números, no opiniones</h3><p>Cada cosa que señalamos salió de una medición. Si algo no se pudo medir, te lo decimos y no cuenta.</p></div>
+      <div><h3>Precios publicados</h3><p>No hay que pedir cotización ni sentarse con nadie para saber de dónde parte.</p></div>
+      <div><h3>De aquí</h3><p>Somos de Puerto Rico y trabajamos con negocios de aquí. Todo gira alrededor de WhatsApp y del celular.</p></div>
+    </div>
+  </div>
+</section>
 
+<section id="contacto" class="cta noche">
+  <div class="env cta-g">
+    <div class="rev">
+      <p class="ceja">Empieza aquí</p>
+      <h2>Tu negocio, <span>encontrable.</span></h2>
+      <p class="sub">Déjanos el Instagram o la página de tu negocio y te escribimos por WhatsApp con lo que vemos. Gratis y sin compromiso.</p>
+      <div class="otros">
+        <a class="btn btn-p" href="https://wa.me/17874546513?text=Hola%2C%20vi%20la%20p%C3%A1gina%20de%20OUTRANK%20y%20quiero%20mi%20auditor%C3%ADa%20gratis">Escribir por WhatsApp <span class="ico" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></a>
+        <a class="btn btn-s" href="tel:+17874546513">Llamar</a>
+      </div>
+    </div>
+    <div class="form-m rev">
       <form class="form" action="https://formsubmit.co/support@outrankpr.com" method="POST">
+        <h3>Pide tu auditoría gratis</h3>
         <input type="hidden" name="_subject" value="Nueva auditoría pedida desde outrankpr.com">
         <input type="hidden" name="_next" value="https://outrankpr.com/gracias.html">
         <input type="hidden" name="_captcha" value="false">
@@ -760,22 +562,13 @@ footer{border-top:2px solid var(--tx);padding:54px 0 38px;margin-top:28px}
         <label for="n">Tu nombre</label>
         <input id="n" name="nombre" type="text" required minlength="2" autocomplete="name" placeholder="Cómo te llamas">
         <label for="w">WhatsApp</label>
-        <input id="w" name="whatsapp" type="tel" required autocomplete="tel"
-               pattern="(?=(?:\D*\d){10,})[\d\s\(\)\+\-]+"
-               title="Escribe tu número con área, por ejemplo 787-000-0000"
-               placeholder="787-000-0000">
-        <label for="e">Tu correo <span class="apagado" style="font-weight:400;text-transform:none;letter-spacing:0">(opcional)</span></label>
+        <input id="w" name="whatsapp" type="tel" required autocomplete="tel" pattern="(?=(?:\D*\d){10,})[\d\s\(\)\+\-]+" title="Escribe tu número con área, por ejemplo 787-000-0000" placeholder="787-000-0000">
+        <label for="e">Tu correo <span>(opcional)</span></label>
         <input id="e" name="correo" type="email" autocomplete="email" placeholder="tucorreo@ejemplo.com">
-        <label for="u">Página de tu negocio</label>
-        <input id="u" name="pagina" type="text" required placeholder="tunegocio.com (o escribe: no tengo)">
-        <button type="submit" class="btn btn-p">Pedir mi auditoría gratis</button>
+        <label for="u">Instagram o página de tu negocio</label>
+        <input id="u" name="pagina" type="text" required minlength="3" placeholder="@tunegocio o tunegocio.com">
+        <button type="submit" class="btn btn-p">Pedir mi auditoría <span class="ico" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></button>
       </form>
-
-      <div class="o">o si prefieres</div>
-      <div style="display:flex;gap:13px;justify-content:center;flex-wrap:wrap">
-        <a class="btn btn-s" href="https://wa.me/17874546513?text=Hola%2C%20vi%20la%20p%C3%A1gina%20de%20OUTRANK%20y%20quiero%20mi%20auditor%C3%ADa%20gratis">Escribir por WhatsApp</a>
-        <a class="btn btn-s" href="tel:+17874546513">Llamar</a>
-      </div>
     </div>
   </div>
 </section>
@@ -787,16 +580,14 @@ footer{border-top:2px solid var(--tx);padding:54px 0 38px;margin-top:28px}
     <div class="pie">
       <div>
         <a href="#top" class="marca" aria-label="OUTRANK, inicio">
-          <svg width="30" height="30" viewBox="0 0 100 100" aria-hidden="true" focusable="false">
-            <path d="M39.84 9.25 A42 42 0 0 0 39.84 90.75" fill="none" stroke="#4C5351"
-                  stroke-width="10" stroke-dasharray="11 9.08" stroke-linecap="butt"/>
-            <path d="M50 8 A42 42 0 0 1 50 92 Z" fill="#00857A"/>
-            <rect x="46.6" y="8" width="6.8" height="84" fill="#16211F"/>
+          <svg width="28" height="28" viewBox="0 0 100 100" aria-hidden="true" focusable="false">
+            <path d="M39.84 9.25 A42 42 0 0 0 39.84 90.75" fill="none" stroke="#9BA7A4" stroke-width="10" stroke-dasharray="11 9.08"/>
+            <path d="M50 8 A42 42 0 0 1 50 92 Z" fill="#45BBAB"/>
+            <rect x="46.6" y="8" width="6.8" height="84" fill="#E4E9E7"/>
           </svg>
           <span class="wm">OUTRANK<i>PR</i></span>
         </a>
-        <p style="margin-top:12px;max-width:290px">Mercadeo digital y automatización para
-          negocios pequeños en Puerto Rico.</p>
+        <p style="margin-top:12px;max-width:300px;font-size:15px">Páginas web, Google y automatización para negocios pequeños en Puerto Rico.</p>
       </div>
       <div class="pie-c">
         <p class="tit">Contacto</p>
@@ -806,8 +597,8 @@ footer{border-top:2px solid var(--tx);padding:54px 0 38px;margin-top:28px}
       </div>
       <div class="pie-c">
         <p class="tit">Horario</p>
-        <p>Lunes a viernes: 8:00 am &ndash; 6:00 pm</p>
-        <p>Sábado: 9:00 am &ndash; 2:00 pm</p>
+        <p>Lunes a viernes: 8:00 am a 6:00 pm</p>
+        <p>Sábado: 9:00 am a 2:00 pm</p>
         <p>Bayamón, Puerto Rico</p>
       </div>
     </div>
@@ -815,6 +606,32 @@ footer{border-top:2px solid var(--tx);padding:54px 0 38px;margin-top:28px}
   </div>
 </footer>
 
-<script>document.getElementById('anio').textContent = new Date().getFullYear();</script>
+<script>
+(function(){
+  var raiz=document.documentElement;
+  function mostrarTodo(){document.querySelectorAll('.rev').forEach(function(e){e.classList.add('ok')})}
+  setTimeout(mostrarTodo,2600);
+  try{
+    document.getElementById('anio').textContent=new Date().getFullYear();
+    if('IntersectionObserver' in window){
+      var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('ok');io.unobserve(e.target)}})},{rootMargin:'0px 0px -8% 0px'});
+      document.querySelectorAll('.rev').forEach(function(e){io.observe(e)});
+    }else mostrarTodo();
+
+    var pant=document.querySelector('.pantalla'), rango=document.querySelector('.rango');
+    function pon(v){pant.style.setProperty('--pos',v+'%');var n=Math.round(v);rango.setAttribute('aria-valuetext',n<35?'Se ve más el después':n>65?'Se ve más el antes':'Mitad antes, mitad después')}
+    rango.addEventListener('input',function(){parar=true;pon(rango.value)});
+    var parar=false, quieto=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if(!quieto){
+      var t0=null, desde=86, hasta=50, dur=1700;
+      pon(desde);
+      setTimeout(function(){
+        function paso(t){if(parar)return; if(!t0)t0=t; var k=Math.min(1,(t-t0)/dur), e=1-Math.pow(1-k,4), v=desde+(hasta-desde)*e; pon(v.toFixed(2)); rango.value=Math.round(v); if(k<1)requestAnimationFrame(paso)}
+        requestAnimationFrame(paso);
+      },700);
+    }
+  }catch(err){raiz.classList.remove('js');mostrarTodo()}
+})();
+</script>
 </body>
 </html>
