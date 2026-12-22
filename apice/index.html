@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ápice Holdings | Bayamón, Puerto Rico</title>
+<meta name="description" content="OUTRANK, ShopFlow, Pit Stop y Racing Energy: páginas web, software para talleres, mecánica y placas solares en Puerto Rico. Un solo número.">
+<meta name="theme-color" content="#0E0F11">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Ápice Holdings">
+<meta property="og:description" content="Donde se gana el tiempo. OUTRANK, ShopFlow, Pit Stop y Racing Energy bajo un mismo techo.">
+<meta property="og:url" content="https://outrankpr.com/apice/">
+<meta property="og:image" content="https://outrankpr.com/apice/og.png">
+<link rel="canonical" href="https://outrankpr.com/apice/">
+<meta property="og:image:alt" content="Logo de Ápice Holdings: una curva de pista con la línea ideal en cobre">
+<meta property="og:locale" content="es_PR">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Organization","name":"Ápice Holdings","url":"https://outrankpr.com/apice/","telephone":"+1-787-454-6513","slogan":"Donde se gana el tiempo.",
+ "founder":{"@type":"Person","name":"Roberto Méndez"},
+ "address":{"@type":"PostalAddress","addressLocality":"Bayamón","addressRegion":"PR","addressCountry":"US"},
+ "subOrganization":[
+  {"@type":"Organization","name":"OUTRANK","url":"https://outrankpr.com","description":"Páginas web y Google para negocios en Puerto Rico."},
+  {"@type":"Organization","name":"ShopFlow","url":"https://robert30z.github.io/shopflow-web/","description":"Sistema para talleres mecánicos."},
+  {"@type":"Organization","name":"Pit Stop","url":"https://robert30z.github.io/PitStop/","description":"Mecánica a domicilio en Bayamón."},
+  {"@type":"Organization","name":"Racing Energy","url":"https://www.facebook.com/profile.php?id=61596372140257","description":"Placas solares y baterías para el hogar."}]}
+</script>
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="preload" href="fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:"Archivo";src:url(fonts/archivo-latin.woff2) format("woff2");
+  font-weight:100 900;font-stretch:62% 125%;font-display:swap}
+
+:root{
+  --carbon:#0E0F11; --grafito:#1A1C1F; --linea-osc:#2A2D31;
+  --titanio:#9AA0A7; --aluminio:#D4D7DB;
+  --pista:#E4E7EA; --blanco:#F6F7F8; --tinta:#16181B; --tinta-2:#4A4F56;
+  --cobre:#B8743A; --cobre-texto:#8A5222; --cobre-claro:#D4935A;
+  --ancho:1240px; --gutter:clamp(20px,5vw,72px);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:"Archivo",system-ui,sans-serif;font-stretch:100%;color:var(--tinta);background:var(--pista);
+  line-height:1.55;font-size:17px;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+img,svg{display:block}
+:focus-visible{outline:2px solid var(--cobre-texto);outline-offset:3px;border-radius:2px}
+.portada :focus-visible,.contacto :focus-visible,.barra :focus-visible{outline-color:var(--cobre-claro)}
+.skip{position:absolute;left:-999px;top:8px;background:var(--blanco);color:var(--tinta);padding:10px 14px;z-index:10}
+.skip:focus{left:8px}
+.wrap{max-width:calc(var(--ancho) + 2 * var(--gutter));margin:0 auto;padding:0 var(--gutter)}
+
+/* Etiqueta de telemetria: Archivo comprimida, mayusculas, espaciada */
+.tele{font-stretch:62%;font-weight:600;font-size:13px;letter-spacing:.22em;text-transform:uppercase}
+
+/* ---------- Barra ---------- */
+.barra{position:absolute;inset:0 0 auto 0;z-index:5}
+.barra .wrap{display:flex;align-items:center;justify-content:space-between;height:88px}
+.marca-mini{display:flex;align-items:center;gap:14px;text-decoration:none;color:var(--aluminio)}
+.marca-mini svg{width:34px;height:34px}
+.marca-mini span{font-stretch:125%;font-weight:500;font-size:15px;letter-spacing:.32em}
+.barra nav{display:flex;gap:30px}
+.barra nav a{color:var(--titanio);text-decoration:none;padding:12px 0}
+.barra nav a:hover{color:var(--aluminio)}
+
+/* ---------- Portada ---------- */
+.portada{background:var(--carbon);color:var(--aluminio);min-height:100svh;display:flex;align-items:center;
+  position:relative;overflow:hidden;padding:120px 0 80px}
+.portada .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center;width:100%}
+.portada .tele{color:var(--cobre-claro)}
+.portada h1{font-stretch:125%;font-weight:500;font-size:clamp(44px,6.4vw,92px);line-height:1.02;
+  letter-spacing:-.01em;color:var(--blanco);margin:26px 0 30px}
+.portada h1 em{font-style:normal;color:var(--cobre-claro)}
+.portada p{max-width:34em;color:var(--titanio);font-size:19px}
+.acciones{display:flex;flex-wrap:wrap;gap:14px;margin-top:40px}
+.btn{display:inline-flex;align-items:center;gap:12px;min-height:52px;padding:0 26px;border-radius:999px;
+  text-decoration:none;font-weight:600;font-size:16px;transition:background .2s,color .2s,border-color .2s}
+.btn-cobre{background:var(--cobre);color:var(--carbon)}
+.btn-cobre:hover{background:var(--cobre-claro)}
+.btn-linea{border:1px solid #5F656D;color:var(--aluminio)}
+.btn-linea:hover{border-color:var(--titanio)}
+.btn svg{width:18px;height:18px}
+
+.sello{width:min(100%,520px);justify-self:end;color:var(--aluminio)}
+.sello .trazada{stroke-dasharray:1;stroke-dashoffset:0}
+.sello .apice{transform-origin:76px 78px}
+
+/* ---------- Compañias ---------- */
+.companias{padding:clamp(90px,12vw,150px) 0 clamp(70px,9vw,120px)}
+.cab{display:flex;justify-content:space-between;align-items:end;gap:40px;margin-bottom:56px;flex-wrap:wrap}
+.cab .tele{color:var(--cobre-texto)}
+.cab h2{font-stretch:125%;font-weight:500;font-size:clamp(32px,4vw,54px);line-height:1.05;margin-top:16px}
+.cab p{max-width:28em;color:var(--tinta-2)}
+
+.circuito{list-style:none}
+.curva{display:grid;grid-template-columns:120px 1fr;min-height:250px}
+.trazo{position:relative}
+.trazo svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.trazo path{fill:none;stroke:var(--cobre);stroke-width:3;vector-effect:non-scaling-stroke}
+.trazo .borde{stroke:#C5CACF;stroke-width:1}
+.trazo i{position:absolute;right:6px;top:50%;width:14px;height:14px;margin-top:-7px;border-radius:50%;
+  background:var(--cobre);box-shadow:0 0 0 6px var(--pista)}
+.ficha{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr) auto;gap:20px 48px;align-items:center;
+  padding:40px 0 40px 28px;border-top:1px solid #C5CACF}
+.curva:last-child .ficha{border-bottom:1px solid #C5CACF}
+.ficha h3{font-stretch:125%;font-weight:600;font-size:clamp(28px,3.2vw,42px);letter-spacing:.04em;line-height:1}
+.ficha .que{font-weight:500;font-size:19px;margin-top:12px;color:var(--tinta)}
+.ficha .det{color:var(--tinta-2)}
+.ficha .para{display:block;color:var(--cobre-texto);margin-top:14px}
+.ir{display:inline-flex;align-items:center;justify-content:center;width:56px;height:56px;border-radius:50%;
+  border:1px solid #B9BEC4;text-decoration:none;transition:background .2s,border-color .2s,color .2s}
+.ir svg{width:20px;height:20px}
+.ir:hover{background:var(--carbon);border-color:var(--carbon);color:var(--blanco)}
+
+/* ---------- Quien ---------- */
+.quien{background:var(--blanco);padding:clamp(80px,10vw,130px) 0}
+.quien .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:64px;align-items:start}
+.quien .tele{color:var(--cobre-texto)}
+.quien h2{font-stretch:125%;font-weight:500;font-size:clamp(30px,3.6vw,48px);line-height:1.08;margin-top:16px}
+.quien .texto p{font-size:20px;color:var(--tinta-2);max-width:32em}
+.quien .texto p+p{margin-top:20px}
+.quien .texto strong{color:var(--tinta);font-weight:600}
+.principios{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:48px;padding-top:32px;border-top:1px solid #D7DADE}
+.principios dt{color:var(--cobre-texto)}
+.principios dd{margin-top:8px;color:var(--tinta-2);font-size:16px}
+
+/* ---------- Contacto ---------- */
+.contacto{background:var(--carbon);color:var(--aluminio);padding:clamp(90px,11vw,140px) 0 0}
+.pie-pagina{background:var(--carbon);padding:110px 0 48px}
+main:focus{outline:none}
+.contacto .tele{color:var(--cobre-claro)}
+.contacto h2{font-stretch:125%;font-weight:500;font-size:clamp(36px,5vw,72px);line-height:1.04;color:var(--blanco);margin:20px 0 22px;max-width:14em}
+.contacto p{color:var(--titanio);max-width:32em;font-size:19px}
+.pie{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;padding-top:28px;
+  border-top:1px solid var(--linea-osc);color:var(--titanio);font-size:14px}
+.pie .marca-mini span{font-size:13px}
+
+/* ---------- Movimiento (solo si el navegador lo soporta y la persona no lo apago) ---------- */
+@media (prefers-reduced-motion:no-preference){
+  .sello .trazada{animation:trazar 1.6s cubic-bezier(.6,0,.2,1) .3s both}
+  .sello .apice{animation:apice .5s cubic-bezier(.3,1.6,.5,1) 1.3s both}
+  @keyframes trazar{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+  @keyframes apice{from{transform:scale(0)}to{transform:scale(1)}}
+  @supports (animation-timeline:view()){
+    .trazo .linea{stroke-dasharray:1;animation:trazar linear both;animation-duration:1ms;animation-timeline:view();animation-range:entry 30% cover 55%}
+    .trazo i{animation:apice linear both;animation-duration:1ms;animation-timeline:view();animation-range:cover 45% cover 55%}
+  }
+}
+
+/* ---------- Anchos ---------- */
+@media (max-width:980px){
+  .portada .wrap{grid-template-columns:1fr}
+  .sello{justify-self:start;width:min(70%,340px);order:-1}
+  .ficha{grid-template-columns:1fr auto;padding-left:20px}
+  .ficha .det{grid-column:1/-1;grid-row:2}
+  .quien .wrap{grid-template-columns:1fr;gap:28px}
+}
+@media (max-width:640px){
+  body{font-size:16px}
+  .barra nav{gap:0}
+  .barra nav a:not(:last-child){display:none}
+  .portada{padding-top:110px}
+  .curva{grid-template-columns:56px 1fr;min-height:0}
+  .trazo i{right:2px;width:12px;height:12px;margin-top:-6px}
+  .ficha{padding:32px 0 32px 14px;gap:14px 16px}
+  .ir{width:48px;height:48px}
+  .principios{grid-template-columns:1fr;gap:18px}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#principal">Saltar al contenido</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="logo" viewBox="0 0 200 200">
+      <circle cx="100" cy="100" r="91" fill="none" stroke="currentColor" stroke-width="6"/>
+      <clipPath id="clip-logo"><circle cx="100" cy="100" r="81"/></clipPath>
+      <g clip-path="url(#clip-logo)">
+        <path d="M52 200 L52 116 A62 62 0 0 1 114 54 L200 54" fill="none" stroke="currentColor" stroke-width="28"/>
+        <path d="M43 200 L43 168 Q48 98 76 78 Q98 52 168 45 L200 43" fill="none" stroke="#B8743A" stroke-width="9"/>
+      </g>
+      <circle cx="76" cy="78" r="9" fill="#B8743A"/>
+    </symbol>
+    <symbol id="flecha" viewBox="0 0 20 20"><path d="M4 10h12M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.6"/></symbol>
+  </defs>
+</svg>
+
+<header class="barra">
+  <div class="wrap">
+    <a class="marca-mini" href="#principal" aria-label="Ápice Holdings, inicio"><svg aria-hidden="true"><use href="#logo"/></svg><span>ÁPICE</span></a>
+    <nav aria-label="Secciones">
+      <a href="#companias">Compañías</a>
+      <a href="#quien">Quién</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </div>
+</header>
+
+<main id="principal" tabindex="-1">
+  <section class="portada" aria-labelledby="titulo">
+    <div class="wrap">
+      <div>
+        <span class="tele">Ápice Holdings · Bayamón, Puerto Rico</span>
+        <h1 id="titulo">Donde se gana <em>el tiempo.</em></h1>
+        <p>En una curva, el ápice es el punto exacto donde se gana o se pierde la vuelta. Así manejamos cada negocio: medir, ajustar y hacerlo un poco mejor cada semana.</p>
+        <div class="acciones">
+          <a class="btn btn-cobre" href="https://wa.me/17874546513">Escribir por WhatsApp</a>
+          <a class="btn btn-linea" href="#companias">Ver las compañías <svg aria-hidden="true"><use href="#flecha"/></svg></a>
+        </div>
+      </div>
+      <svg class="sello" viewBox="0 0 200 200" role="img" aria-label="Logo de Ápice: una curva de pista con la línea ideal tocando el ápice">
+        <circle cx="100" cy="100" r="92" fill="none" stroke="currentColor" stroke-width="2"/>
+        <clipPath id="clip-sello"><circle cx="100" cy="100" r="85"/></clipPath>
+        <g clip-path="url(#clip-sello)">
+          <path d="M52 200 L52 116 A62 62 0 0 1 114 54 L200 54" fill="none" stroke="currentColor" stroke-width="22"/>
+          <path class="trazada" pathLength="1" d="M43 200 L43 168 Q48 98 76 78 Q98 52 168 45 L200 43" fill="none" stroke="#B8743A" stroke-width="5"/>
+        </g>
+        <circle class="apice" cx="76" cy="78" r="5.5" fill="#B8743A"/>
+      </svg>
+    </div>
+  </section>
+
+  <section class="companias" id="companias" aria-labelledby="t-comp">
+    <div class="wrap">
+      <div class="cab">
+        <div><span class="tele">Las compañías</span><h2 id="t-comp">Cuatro negocios,<br>una misma línea.</h2></div>
+        <p>Cada compañía tiene su propio trabajo. Las une la forma de hacerlo: claro, documentado y sin promesas que no se pueden cumplir.</p>
+      </div>
+
+      <ol class="circuito" role="list">
+        <li class="curva">
+          <div class="trazo" aria-hidden="true"><svg viewBox="0 0 100 100" preserveAspectRatio="none"><path class="borde" d="M100 0V100"/><path class="linea" pathLength="1" d="M12 0 C12 30 92 32 92 50 C92 68 12 70 12 100"/></svg><i></i></div>
+          <div class="ficha">
+            <div><h3>OUTRANK</h3><p class="que">Páginas web y Google para negocios en Puerto Rico.</p></div>
+            <p class="det">Hacemos la página de tu negocio, la preparamos para Google y la dejamos lista para que te escriban por WhatsApp. Si ya tienes una, te decimos gratis qué está fallando.<span class="para tele">Para dueños de negocio</span></p>
+            <a class="ir" href="https://outrankpr.com" aria-label="Ir a OUTRANK"><svg aria-hidden="true"><use href="#flecha"/></svg></a>
+          </div>
+        </li>
+        <li class="curva">
+          <div class="trazo" aria-hidden="true"><svg viewBox="0 0 100 100" preserveAspectRatio="none"><path class="borde" d="M100 0V100"/><path class="linea" pathLength="1" d="M12 0 C12 30 92 32 92 50 C92 68 12 70 12 100"/></svg><i></i></div>
+          <div class="ficha">
+            <div><h3>ShopFlow</h3><p class="que">El taller, ordenado desde el celular.</p></div>
+            <p class="det">Órdenes con firma del cliente, fotos del carro, recibo en PDF por WhatsApp y el reporte de lo que produjo cada técnico. En español, con IVU y ATH Móvil.<span class="para tele">Para talleres mecánicos</span></p>
+            <a class="ir" href="https://robert30z.github.io/shopflow-web/" aria-label="Ir a ShopFlow"><svg aria-hidden="true"><use href="#flecha"/></svg></a>
+          </div>
+        </li>
+        <li class="curva">
+          <div class="trazo" aria-hidden="true"><svg viewBox="0 0 100 100" preserveAspectRatio="none"><path class="borde" d="M100 0V100"/><path class="linea" pathLength="1" d="M12 0 C12 30 92 32 92 50 C92 68 12 70 12 100"/></svg><i></i></div>
+          <div class="ficha">
+            <div><h3>Pit Stop</h3><p class="que">Mecánica a domicilio en Bayamón.</p></div>
+            <p class="det">Frenos, luces en el panel, alternadores, starters y bombas de agua, en tu marquesina. Te explicamos el porqué antes del precio y cada trabajo queda documentado con fotos.<span class="para tele">Para dueños de carro del área metro</span></p>
+            <a class="ir" href="https://robert30z.github.io/PitStop/" aria-label="Ir a Pit Stop"><svg aria-hidden="true"><use href="#flecha"/></svg></a>
+          </div>
+        </li>
+        <li class="curva">
+          <div class="trazo" aria-hidden="true"><svg viewBox="0 0 100 100" preserveAspectRatio="none"><path class="borde" d="M100 0V100"/><path class="linea" pathLength="1" d="M12 0 C12 30 92 32 92 50 C92 68 12 70 12 100"/></svg><i></i></div>
+          <div class="ficha">
+            <div><h3>Racing Energy</h3><p class="que">Placas solares y baterías para tu casa.</p></div>
+            <p class="det">Te explicamos las opciones con calma, con números claros, antes de que decidas.<span class="para tele">Para hogares en Puerto Rico</span></p>
+            <a class="ir" href="https://www.facebook.com/profile.php?id=61596372140257" aria-label="Ir a Racing Energy en Facebook"><svg aria-hidden="true"><use href="#flecha"/></svg></a>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="quien" id="quien" aria-labelledby="t-quien">
+    <div class="wrap">
+      <div><span class="tele">Quién está detrás</span><h2 id="t-quien">Roberto Méndez</h2></div>
+      <div class="texto">
+        <p>Bayamón. Viene del mundo del racing y lo trae a cada negocio: <strong>preparar, medir y bajar el tiempo</strong>, una vuelta a la vez.</p>
+        <p>Si algo no te conviene, te lo va a decir, aunque él no gane con eso. Esa es la marca.</p>
+        <dl class="principios">
+          <div><dt class="tele">Medir</dt><dd>Antes y después, con números reales.</dd></div>
+          <div><dt class="tele">Documentar</dt><dd>Cada trabajo con fotos y por escrito.</dd></div>
+          <div><dt class="tele">Mejorar</dt><dd>Un poco cada semana, sin parar.</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <section class="contacto" id="contacto" aria-labelledby="t-cont">
+    <div class="wrap">
+      <span class="tele">Contacto</span>
+      <h2 id="t-cont">Un solo número para todo.</h2>
+      <p>Escríbenos y te conectamos con la compañía que necesitas: tu página, tu taller, tu carro o tu casa.</p>
+      <div class="acciones">
+        <a class="btn btn-cobre" href="https://wa.me/17874546513">Escribir por WhatsApp</a>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="pie-pagina">
+  <div class="wrap pie">
+    <span class="marca-mini"><svg aria-hidden="true"><use href="#logo"/></svg><span>ÁPICE HOLDINGS</span></span>
+    <span>Bayamón, Puerto Rico · © 2026</span>
+  </div>
+</footer>
+</body>
+</html>
