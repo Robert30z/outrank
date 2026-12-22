@@ -190,6 +190,20 @@ section{scroll-margin-top:96px}
 .vacante h3{font-size:clamp(24px,2.4vw,32px)}
 .vacante p{color:var(--mut);margin-top:6px;max-width:52ch}
 
+/* nuestros negocios */
+.casa{list-style:none;display:grid;grid-template-columns:repeat(2,1fr);gap:36px 16px}
+@media(min-width:900px){.casa{grid-template-columns:repeat(4,1fr);gap:24px;padding-bottom:56px}.casa li:nth-child(even){transform:translateY(56px)}}
+.casa a{display:block;text-decoration:none;border-radius:34px}
+.casa .mini{max-width:none;transition:transform .5s var(--spring)}
+.casa .mini:nth-child(n){margin-top:0;display:block}
+.casa a:hover .mini,.casa a:focus-visible .mini{transform:translateY(-8px)}
+.casa .ov{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+@media(prefers-reduced-motion:reduce){.casa .mini{transition:none}.casa a:hover .mini,.casa a:focus-visible .mini{transform:none}}
+.casa h3{position:relative;display:flex;align-items:center;justify-content:space-between;gap:8px;margin:20px 4px 6px;font-size:clamp(20px,2.1vw,27px)}
+.casa h3 svg{width:18px;height:18px;flex:none;color:var(--ac-tx)}
+.casa p{margin:0 4px;color:var(--mut);font-size:15px;line-height:1.45}
+.sec-t.seg{margin-top:clamp(88px,10vw,140px)}
+
 /* antes / despues */
 .ad{display:grid;grid-template-columns:1fr;border-radius:32px;overflow:hidden;box-shadow:inset 0 0 0 1px var(--lin-f)}
 @media(min-width:820px){.ad{grid-template-columns:1fr 1fr}}
@@ -252,6 +266,15 @@ section{scroll-margin-top:96px}
 .p li::before{content:'';position:absolute;left:0;top:10px;width:14px;height:2px;background:var(--ac)}
 .p.dest li::before{background:var(--ac-n)}
 .p .btn{margin-top:auto;justify-content:space-between}
+.p .con{margin:0 0 24px;padding:14px 16px;border-radius:16px;background:var(--wash);font-size:15px;color:var(--tinta)}
+.p .con b{font-weight:650}
+.cuido{margin-top:16px;border-radius:32px;padding:30px 32px;background:var(--claro);box-shadow:inset 0 0 0 1px var(--lin);display:grid;gap:16px;align-items:center}
+@media(min-width:900px){.cuido{grid-template-columns:auto 1fr auto;gap:40px}}
+.cuido h3{font-size:24px}
+.cuido h3 span{display:block;margin-top:6px;font:700 34px/1 var(--disp);letter-spacing:-.04em}
+.cuido h3 small{font:500 15px 'Work Sans';color:var(--mut);letter-spacing:0}
+.cuido p{color:var(--mut);font-size:15.5px;max-width:58ch}
+.cuido .btn{justify-self:start}
 .extra{margin-top:24px;font-size:15px;color:var(--mut)}
 
 /* por que */
@@ -378,7 +401,35 @@ footer{background:var(--noche);color:var(--mut-n);border-top:1px solid var(--lin
 <section id="trabajos" class="sec claro">
   <div class="env">
     <div class="sec-t rev">
-      <p class="ceja">Trabajos reales</p>
+      <p class="ceja">Nuestros negocios</p>
+      <h2>Empezamos por los nuestros.</h2>
+      <p>Cuatro marcas de la casa, cuatro mundos distintos. Las páginas las hicimos nosotros y ninguna se parece a la otra. Entra y míralas.</p>
+    </div>
+    <ul class="casa" role="list">
+      <li><a href="https://robert30z.github.io/pitstop-web/" target="_blank" rel="noopener">
+        <div class="mini"><img src="trabajos/n-pitstop.webp" width="600" height="1298" loading="lazy" alt="Portada de Pit Stop: frenos y mecánica, en su marquesina"></div>
+        <h3>Pit Stop <span class="ov">(abre en otra pestaña)</span><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></h3>
+        <p>Mecánica a domicilio en Bayamón y área metro</p>
+      </a></li>
+      <li><a href="https://www.onexwallet.com/" target="_blank" rel="noopener">
+        <div class="mini"><img src="trabajos/n-onex.webp" width="600" height="1298" loading="lazy" alt="Portada de One X Wallet: un respiro para tu crédito"></div>
+        <h3>One X Wallet <span class="ov">(abre en otra pestaña)</span><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></h3>
+        <p>Educación y reparación de crédito</p>
+      </a></li>
+      <li><a href="https://robert30z.github.io/30THIRTY/" target="_blank" rel="noopener">
+        <div class="mini"><img src="trabajos/n-thirty.webp" width="600" height="1298" loading="lazy" alt="Portada de 30THIRTY: Earn your crown"></div>
+        <h3>30THIRTY <span class="ov">(abre en otra pestaña)</span><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></h3>
+        <p>Ropa de calle de Bayamón. Primer drop en camino</p>
+      </a></li>
+      <li><a href="https://robert30z.github.io/shopflow-web/" target="_blank" rel="noopener">
+        <div class="mini"><img src="trabajos/n-shopflow.webp" width="600" height="1298" loading="lazy" alt="Portada de ShopFlow: el taller ordenado desde el celular"></div>
+        <h3>ShopFlow <span class="ov">(abre en otra pestaña)</span><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></h3>
+        <p>El sistema para talleres, desde el celular</p>
+      </a></li>
+    </ul>
+
+    <div class="sec-t seg rev">
+      <p class="ceja">Clientes</p>
       <h2>Esto no es una plantilla. Es un negocio de aquí.</h2>
       <p>Cada página sale del mundo de su dueño: sus fotos, sus precios, su forma de hablar. Así se ve una ya publicada.</p>
     </div>
@@ -514,12 +565,18 @@ footer{background:var(--noche);color:var(--mut-n);border-top:1px solid var(--lin
         <a href="#contacto" class="btn btn-p" aria-label="Empezar con la página web desde $650">Empezar <span class="ico" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></a>
       </div>
       <div class="p rev">
-        <h3 class="t">Mensualidad</h3>
-        <div class="v">Desde $85<small>/mes</small></div>
-        <div class="d">Para que no se quede parada. Según lo que incluya.</div>
-        <ul><li>Cambios y mantenimiento</li><li>Contenido y publicaciones</li><li>Google Business al día</li><li>Automatizaciones andando</li><li>Informe mensual</li></ul>
-        <a href="#contacto" class="btn btn-s" aria-label="Hablar del plan mensual desde $85 al mes">Hablemos</a>
+        <h3 class="t">Mercadeo</h3>
+        <div class="v">Desde $300<small>/mes</small></div>
+        <div class="d">Si tu página la hicimos nosotros. Trae el cuido incluido.</div>
+        <p class="con"><b>¿Solo quieres el mercadeo?</b> Sin página nuestra, desde $500 al mes.</p>
+        <ul><li>8 publicaciones al mes en Facebook e Instagram</li><li>Tu ficha de Google al día</li><li>Informe mensual</li><li>Hasta 4 horas de trabajo al mes</li></ul>
+        <a href="#contacto" class="btn btn-s" aria-label="Hablemos del mercadeo: desde $300 al mes con página nuestra, desde $500 sin ella">Hablemos</a>
       </div>
+    </div>
+    <div class="cuido rev">
+      <h3>Cuido de tu página <span>Desde $85<small>/mes</small></span></h3>
+      <p>Para que no se quede parada: respaldos, revisión mensual y hasta 1 hora de cambios chiquitos. No incluye publicaciones.</p>
+      <a href="#contacto" class="btn btn-s" aria-label="Hablar del cuido de tu página desde $85 al mes">Hablemos</a>
     </div>
     <p class="extra">Manejo de anuncios pagados: 15% de lo que inviertas, desde $300 al mes.</p>
   </div>
